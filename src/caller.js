@@ -55,6 +55,13 @@ timestamps, and one that looks stale is fetched again with \`curl\` before
 being discarded, because a web-fetch tool has served months-old copies of pages
 that were current at the source. A site that refuses is skipped.
 
+When a publisher found in that search advertises its own search endpoint, use
+it to find an article or a later update on that site. Use public search terms
+and keep the Newsworthy token on this API.
+Open the article and check its publication and update times. Keep the broad
+news search when the index is missing, stale or has no useful result.
+[How to use a publisher’s search](https://github.com/astrojams1/skills/blob/main/docs/web-access.md)
+
 ### The sentence
 
 The sentence is final before anything is sent: at most 132 characters,
