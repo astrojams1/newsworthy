@@ -580,11 +580,9 @@ Branch Tracking**, not Settings → Git.
 false`, so a `"//"` key fails the deploy before any build runs. Rationale for
 anything in that file belongs here instead.
 
-**Preview builds are skipped** via `ignoreCommand`: every branch preview failed
-in a second (`BUILD_FAILED`, "Resource provisioning failed", no logs) and
-emailed, while production built. Exit 0 skips, exit 1 builds; the test matches
-`preview` rather than negating `production`, so an unset `VERCEL_ENV` still
-builds.
+**Preview builds are skipped** via `ignoreCommand` (every branch preview failed
+with `BUILD_FAILED` and no logs). It matches `preview` rather than negating
+`production`, so an unset `VERCEL_ENV` still builds.
 
 **Settings are a sheet, and the theme is one of them.** `/settings` (the gear in
 the header, beside share) rises over the reading as a sheet in the apps and is a
@@ -671,9 +669,8 @@ Native delivery needs credentials this repository cannot hold: an APNs key and
 an FCM service account uploaded to EAS. Until they are, the switch registers a
 token and nothing arrives — see `docs/mobile-release.md`.
 
-**Avoid native dependencies.** `better-sqlite3` broke the first deploy (npm
-skipped its install script; the import threw at cold start). Prefer pure-JS or
-HTTP drivers.
+**Avoid native dependencies.** `better-sqlite3` broke the first deploy (its
+install script never ran). Prefer pure-JS or HTTP drivers.
 
 **v5 changed what is measured, not just the wording.** v1 through v4 asked
 whether the news was worth the reader's attention across money, career,
@@ -721,15 +718,10 @@ cannot go stale as versions accumulate. A new rule needs a new test — a count
 check fails otherwise.
 
 **A caller can be reading a version you retired hours ago.** On 2026-08-29 the
-hourly caller fetched `/api/instructions` and received v9 while the server
-stamped its submission v11 — three releases apart, six hours stale. It reported
-this as a Vercel edge cache. It is not: outside fetches got the current
-version with `no-store`, `x-vercel-cache: MISS` and `age: 0`, and a
-cache-busted URL returned the same bytes, so the cache sat on the caller's side.
-
-Callers now read with `curl`, which keeps no copy. A stale-copy explanation is
-still the first thing to check when a prompt change appears to have had no
-effect.
+hourly caller received v9 from `/api/instructions` while the server stamped its
+submission v11; the stale copy sat on the caller's side, not Vercel's edge.
+Callers now read with `curl`, which keeps no copy. Still check for a stale copy
+first when a prompt change appears to have had no effect.
 
 **A prompt edit was unfalsifiable until callers started returning a digest.**
 Five wordings of the same instruction — v2's banned-phrase list, v5's "do not
@@ -768,33 +760,17 @@ A mismatch is never a rejection. A rejected reading says nothing about the
 delivery path; a stored reading carrying a false flag says everything, and the
 rejection rules stay four.
 
-**What the digest showed, immediately.** The first verified readings split the
-series in a way no prompt edit had:
+**What the digest showed, immediately.** None of the first 3 verified readings
+carried a score-justifying clause; 8 of 22 unverified ones did. The flood story
+that had prompted v10 came back verified, at the same score, with no clause.
+Three readings is not a result, but they first told a wrong scale from one
+that never arrived.
 
-| | readings | with a score-justifying clause | of those scoring 4 or below |
-|---|---|---|---|
-| verified | 3 | 0 | 0 of 2 |
-| unverified | 22 | 8 | 6 of 11 |
-
-Every reading carrying the clause was unverified. The one that had prompted v10
-— a flood story ending "; distant from US readers" — reappeared as the same
-story, verified, at the same score, as "Glacier collapse floods on the
-Nepal-Tibet border killed more than 500 people, with roughly 1,500 still
-missing as searches continue." No clause.
-
-Three verified readings is not a result, but they first separated a scale
-that rates wrongly from one the rater never received.
-
-**v10 and v11 were written against evidence that has not survived.** Both
-answered the trailing clause ("distant from US readers") with a theory about
-rung 3, built on readings the rater produced from **v9's text** while the
-server stamped them v10 and v11. Neither is disproved, only unsupported; they
-are kept because readings reference them, not as a basis for the next version.
-
-The reusable part is the method, not the conclusions: five wordings of one
-prohibition were shipped across nine months of versions, each judged by a rate
-measured on readings nobody could attribute to the text being judged. A prompt
-change is not evaluable until the readings answering it are verified.
+**v10 and v11 were written against evidence that has not survived**: readings
+the rater produced from **v9's text** while the server stamped them v10 and v11.
+Neither is disproved, only unsupported; they are kept because readings reference
+them, not as a basis for the next version. A prompt change is not evaluable
+until the readings answering it are verified.
 
 **v12 changes sentence writing, not calibration.** Output asks for at most 150
 characters, one clear development, familiar abbreviations and useful specifics,
@@ -925,3 +901,8 @@ foregrounding or a tap; Settings has "Last checked 18m ago". Widgets lead with
 "5h ago:" (Android stacks a muted layer; colour spans go stale on a theme
 switch) and "Checked at 10:21", a clock time needing no redraw. v25+ ask
 132 for "Update: "; other prefixes keep 135. See `docs/story-age.md`.
+
+## Signatures and facts (shared rules, James 2026-11-30)
+
+- **Anything that needs James's signature goes through Autograph**, never a "blocked on James" or "for James" line, an emailed PDF or another e-sign service. Fill the whole document as an unsigned PDF, then create a request: read <https://autograph-astrojams.vercel.app/skill.md>; the Bearer key is `AUTOGRAPH_AGENT_KEY` or `op://API Tokens/Autograph agent key/credential`; on the Mac, `/Volumes/ssd/code/autograph/scripts/autograph.mjs` (workflow: `/Volumes/ssd/code/autograph/docs/agent-workflow.md`). Put `Sign: [title](link)` in the chat or run report; the link goes nowhere else, and ledgers carry only the request ID. Later runs check the request by ID, download the signed PDF and finish the job themselves.
+- **Facts are on file, not dug up.** Read `docs/facts.md` before searching mail, Drive or old documents. Any fact a run has to search for (legal name, EIN, address, tax classification, account IDs, prices, form answers, who someone is) goes into `docs/facts.md` in the same run, with its source and date. Secrets go in 1Password, never there.
