@@ -147,7 +147,7 @@ Generated from `ledger.json` by the app-release skill's `ledger.mjs`; never edit
 | widget.sentence-fit | waiting_verification | agent | observed | 2026-10-24 | Owner's iPhone medium widget cut a 134-character sentence to 'since…' behind '1d ago:' with room for 'May.': the shared 140-character guard charged the age prefix to the body. The guard now keeps 135 for the body behind either prefix (JS, Swift, Java); unit tests and the Android compile pass. Not verified on a device. | In the next iOS and Android builds, check a 135-character body behind '23h ago:' on the medium widget at 338 and 364 points and on Android: shown whole, or stepped down, ellipsized only when it cannot fit. Then app name off, 321 x 148 and larger Dynamic Type. |
 | ui.send-feedback | waiting_verification | agent | observed | 2026-11-07 | Send Feedback added to Settings on iOS and Android. Release simulator, iOS 27.0, iPhone 16 Pro Max and iPad Pro 13: UI test taps the row and sees the address with Copy. | Not exercised: the mail composer itself (simulator has no account) and Android. |
 | story-updates.native | waiting_verification | agent | observed | 2026-11-14 | Release simulator build of 17d017b (app source identical to build 33's aea5a9b), iPhone 17 Pro Max iOS 27.0: XCUITest tour passed; the FAA Outage entry showed its update below the rated sentence behind a thin rule with an 'Update · 16h ago' caption, accessibility label 'Updated 16h ago: …'; reading and Settings (Send Feedback) present. Simulator evidence, not device. | Not exercised natively: Update: label on the reading and widgets (needs a live new development in a known story); Android needs its next build. |
-| media.update-recheck | done | agent | observed | 2026-11-14 | 1.0.3 media recheck: screenshots (v26), the 1.0.1 iPhone and iPad previews, header and search creative kept. Build 33's timeline adds an optional update block below an entry and an optional Update: label; entries without an update and the reading render as in the captures, so nothing shown is gone or changed. Listing copy (description with story updates, What's New) saved and read back on 1.0.3; the preview and creative placements carried to 1.0.3 (assets place found none missing). | Optional: a timeline screenshot showing an update block, from the native capture in /Volumes/ssd/builds/newsworthy/qa-1.0.3-review-20261114/shots, with the next gallery refresh. |
+| media.update-recheck | done | agent | observed | 2026-11-14 | 1.0.3 media recheck: screenshots (v26), the 1.0.1 iPhone and iPad previews, header and search creative kept. Build 33's timeline adds an optional update block below an entry and an optional Update: label; entries without an update and the reading render as in the captures, so nothing shown is gone or changed. Listing copy (description with story updates, What's New) saved and read back on 1.0.3; the preview and creative placements carried to 1.0.3 (assets place found none missing). | Optional: a timeline screenshot showing an update block, from the native capture in /Volumes/ssd/projects/newsworthy/builds/qa-1.0.3-review-20261114/shots, with the next gallery refresh. |
 | rating.native | done | agent | observed | 2026-11-19 | Release simulator build of 4c81e64 (1.0.4) on iOS 27.0 iPhone clone, rating state seeded one share from due: completed share (Copy) showed the App Store's own 'Enjoying Newsworthy?' prompt once; a second share showed none; onboarding, reading and Settings > Send Feedback present. Simulator only; Apple decides whether the sheet appears in store builds | — |
 | ui.more-apps | done | agent | observed | 2026-11-24 | Release simulator build of ae5de53 (1.0.5, 35) on iPhone 16 Pro iOS 27.0: Settings shows More apps after Send Feedback; the list shows Füd, Space Worms, Data Center, Hanzi Cards, Importron, LOB, Nametag, Plenty and Rhythm with icon, name and line, not Newsworthy; tapping Füd opened apps.apple.com/app/id6739075763 in Safari (no App Store app on the simulator). | Not exercised: iPad layout and a real App Store app on a device. |
 | ui.first-launch | done | agent | observed | 2026-11-24 | Same build launched with -firstLaunchSend 1: /api/launch counted one event (newsworthy 1.0.5 ios debug, n=1, day 2026-11-23 Pacific); a second launch with the flag sent nothing more (still n=1). A simulator run reports debug. | — |
@@ -4397,7 +4397,7 @@ Next: Verify the task worktree has no unmerged commits, uncommitted work, active
 
 Verified cleanup: after clean-tree, merged-branch, ignored-generated-files and no-active-cwd checks, supported forced removal completed. Git worktree inventory no longer lists that task tree; branch ad86371605f2ced2a218bdbcb0eff5637277dd61 and external validation evidence are preserved. Canonical checkout and other worktrees are unchanged.
 
-- /Volumes/ssd/builds/app-release-260/consumer-delivery.json: recorded completed cleanup and preserved source/evidence
+- /Volumes/ssd/projects/skills/builds/app-release-260/consumer-delivery.json: recorded completed cleanup and preserved source/evidence
 - Git canonical status remained clean; branch retained; worktree inventory verified after removal
 
 ### 450. issue.consumer-command-cwd — failed
@@ -4417,7 +4417,7 @@ Next: Restore empty canonical submodule working directory, verify unchanged sour
 Canonical empty submodule state and original clean source restored; corrected isolated initialization and app-root metadata read verified.
 
 - Canonical HEAD 87b2d3f09cd2a850eab8de318887d54a0ce86f2f remains clean and vendor/skills is uninitialized; new worktree source is 92a88f7 with vendor/skills exactly ec8729401fdfad46d15a20ebde2a79e96f36f2b9; app package/README read succeeds from correct root.
-- Newly initialized clean canonical clone preserved on SSD at /Volumes/ssd/builds/app-release-271/newsworthy/canonical-init-recovery; preexisting submodule configuration and clone objects retained.
+- Newly initialized clean canonical clone preserved on SSD at /Volumes/ssd/projects/skills/builds/app-release-271/newsworthy/canonical-init-recovery; preexisting submodule configuration and clone objects retained.
 
 ### 452. issue.copy-review-table — failed
 
@@ -4443,8 +4443,8 @@ Separating blank line removed before committed head; independent current-head re
 
 Send Feedback added to Settings on iOS and Android. Release simulator, iOS 27.0, iPhone 16 Pro Max and iPad Pro 13: UI test taps the row and sees the address with Copy.
 
-- /Volumes/ssd/builds/newsworthy/qa-1.0.1/tour-iphone.xcresult
-- /Volumes/ssd/builds/newsworthy/qa-1.0.1/tour-ipad.xcresult
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.1/tour-iphone.xcresult
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.1/tour-ipad.xcresult
 
 Next: Not exercised: the mail composer itself (simulator has no account) and Android.
 
@@ -4585,8 +4585,8 @@ Next: Owner installs TestFlight 1.0.3 (33) on an iPhone: timeline in story order
 
 Release simulator build of 17d017b (app source identical to build 33's aea5a9b), iPhone 17 Pro Max iOS 27.0: XCUITest tour passed; the FAA Outage entry showed its update below the rated sentence behind a thin rule with an 'Update · 16h ago' caption, accessibility label 'Updated 16h ago: …'; reading and Settings (Send Feedback) present. Simulator evidence, not device.
 
-- /Volumes/ssd/builds/newsworthy/qa-1.0.3-review-20261114/tour-iphone.xcresult
-- /Volumes/ssd/builds/newsworthy/qa-1.0.3-review-20261114/shots/1E0D2497-8F4F-49BB-9012-4742488E4751.png sha256 92d32154…2a27
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.3-review-20261114/tour-iphone.xcresult
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.3-review-20261114/shots/1E0D2497-8F4F-49BB-9012-4742488E4751.png sha256 92d32154…2a27
 
 Next: Not exercised natively: Update: label on the reading and widgets (needs a live new development in a known story); Android needs its next build.
 
@@ -4599,7 +4599,7 @@ Next: Not exercised natively: Update: label on the reading and widgets (needs a 
 - /Volumes/ssd/projects/app-release-daily/evidence/app-review-daily-20261114T170544Z-newsworthy-listing.log
 - /Volumes/ssd/projects/app-release-daily/evidence/app-review-daily-20261114T170544Z-newsworthy-assets.txt
 
-Next: Optional: a timeline screenshot showing an update block, from the native capture in /Volumes/ssd/builds/newsworthy/qa-1.0.3-review-20261114/shots, with the next gallery refresh.
+Next: Optional: a timeline screenshot showing an update block, from the native capture in /Volumes/ssd/projects/newsworthy/builds/qa-1.0.3-review-20261114/shots, with the next gallery refresh.
 
 ### 471. apple.review — waiting_provider
 
@@ -4642,7 +4642,7 @@ Build 34 in Release QA (internal), IN_BETA_TESTING, 1 tester. The app has no ext
 
 Release simulator build of 4c81e64 (1.0.4) on iOS 27.0 iPhone clone, rating state seeded one share from due: completed share (Copy) showed the App Store's own 'Enjoying Newsworthy?' prompt once; a second share showed none; onboarding, reading and Settings > Send Feedback present. Simulator only; Apple decides whether the sheet appears in store builds
 
-- /Volumes/ssd/builds/newsworthy/qa-1.0.4-review-20261119/tour-iphone.xcresult
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.4-review-20261119/tour-iphone.xcresult
 
 ### 476. apple.listing — done
 
@@ -4695,8 +4695,8 @@ Build 35 in Release QA (internal IN_BETA_TESTING, 1 tester), What to Test set. T
 
 Release simulator build of ae5de53 (1.0.5, 35) on iPhone 16 Pro iOS 27.0: Settings shows More apps after Send Feedback; the list shows Füd, Space Worms, Data Center, Hanzi Cards, Importron, LOB, Nametag, Plenty and Rhythm with icon, name and line, not Newsworthy; tapping Füd opened apps.apple.com/app/id6739075763 in Safari (no App Store app on the simulator).
 
-- /Volumes/ssd/builds/newsworthy/qa-1.0.5-review-20261124/tour-iphone.xcresult
-- /Volumes/ssd/builds/newsworthy/qa-1.0.5-review-20261124/03-more-apps.png
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.5-review-20261124/tour-iphone.xcresult
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.5-review-20261124/03-more-apps.png
 
 Next: Not exercised: iPad layout and a real App Store app on a device.
 
@@ -4706,7 +4706,7 @@ Next: Not exercised: iPad layout and a real App Store app on a device.
 
 Same build launched with -firstLaunchSend 1: /api/launch counted one event (newsworthy 1.0.5 ios debug, n=1, day 2026-11-23 Pacific); a second launch with the flag sent nothing more (still n=1). A simulator run reports debug.
 
-- /Volumes/ssd/builds/newsworthy/qa-1.0.5-review-20261124/01-first-open.png
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.5-review-20261124/01-first-open.png
 
 ### 483. apple.privacy-label — waiting_provider
 
@@ -4752,7 +4752,7 @@ The privacy page said the first-open message tells whether the app came from the
 
 simctl io screenshot into the QA folder or scratchpad failed (Operation not permitted) under the session sandbox; writing into the device's data/tmp and moving the file worked, and the XCUITest tour's shots came from its xcresult.
 
-- /Volumes/ssd/builds/newsworthy/qa-1.0.5-review-20261124/01-first-open.png
+- /Volumes/ssd/projects/newsworthy/builds/qa-1.0.5-review-20261124/01-first-open.png
 
 ### 488. apple.privacy — waiting_user
 
