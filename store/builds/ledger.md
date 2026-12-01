@@ -548,7 +548,7 @@ and search creative carried over and were kept: nothing they show changed. Revie
 characters (4,216; 409 refusal, nothing written); #276 cut them to 3,893 and made `npm test` run the store validator.
 Before submitting, a Release simulator build of 17d017b on iPhone 17 Pro Max iOS 27.0 passed an XCUITest tour: the
 FAA Outage entry showed its update below the sentence with the "Update · 16h ago" caption
-(`/Volumes/ssd/builds/newsworthy/qa-1.0.3-review-20261114/`). Build 33 was attached and submitted as `784b3986`,
+(`/Volumes/ssd/projects/newsworthy/builds/qa-1.0.3-review-20261114/`). Build 33 was attached and submitted as `784b3986`,
 AFTER_APPROVAL. WAITING_FOR_REVIEW was read back on the version and the submission. No cloud build, sandbox or spend.
 
 | Issue | Symptom and cause | Fix | Verified |
@@ -572,7 +572,7 @@ QA, internal `IN_BETA_TESTING`, one tester. The app has no external TestFlight g
 simulator build of the same commit on an iOS 27.0 iPhone (a clone of the pool's phone-secondary, deleted after) passed
 an XCUITest tour with the rating state seeded one share from due: a completed share showed the App Store's own
 "Enjoying Newsworthy?" sheet once and a second share showed nothing
-(`/Volumes/ssd/builds/newsworthy/qa-1.0.4-review-20261119/`). `asc.mjs listing` created the 24 languages (App Info and
+(`/Volumes/ssd/projects/newsworthy/builds/qa-1.0.4-review-20261119/`). `asc.mjs listing` created the 24 languages (App Info and
 version localizations) and read each back; screenshots, previews, header and search creative carried over unchanged.
 Build 34 attached and submitted as `13d98e06-7b11-49a1-b40a-1c77da90c672`, AFTER_APPROVAL; WAITING_FOR_REVIEW read back
 on the version and the submission, build 34 attached. Nomination still waived. No cloud build, sandbox or spend.
@@ -598,7 +598,7 @@ internal `IN_BETA_TESTING`, one tester, What to Test set; no external group exis
 same commit on the pool's phone-primary (iOS 27.0, lock taken and released, app uninstalled after) passed an XCUITest
 tour: More apps after Send Feedback, nine apps and not Newsworthy, a tap opening the Füd App Store page; a
 `-firstLaunchSend` launch was counted once as `debug` and not again
-(`/Volumes/ssd/builds/newsworthy/qa-1.0.5-review-20261124/`). `asc.mjs listing` created 1.0.5 and read back all 24
+(`/Volumes/ssd/projects/newsworthy/builds/qa-1.0.5-review-20261124/`). `asc.mjs listing` created 1.0.5 and read back all 24
 languages; review details saved; screenshots kept; build 35 attached; GET readback PREPARE_FOR_SUBMISSION,
 AFTER_APPROVAL, build 35. Not submitted yet: `privacy-label.mjs check` fails until App Store Connect's App Privacy adds
 Usage Data > Product Interaction (Analytics, not linked, not tracking), which the parent run publishes. No cloud
