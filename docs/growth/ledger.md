@@ -28,6 +28,7 @@ Cumulative figures from App Store Connect, added at each measurement.
 | [2026-10-21](#2026-10-21-youtube-short-trailer) | Trailer as a YouTube Short, from the owner's personal channel | YouTube Shorts | `yt-trailer-202610` (channel link) | done | +1 day: 29 impressions, 24 views (all in the first ~3 h), 0.1 h watched, 1 subscriber, no downloads. Stalled |
 | [2026-10-22](#2026-10-21-launch-audit) | Website offers the iOS app: Smart App Banner, support page, `llms.txt` | Website | — | done | Copy says iOS is live at $1; no reading-screen badge (see the audit's addition) |
 | [2026-10-22](#2026-10-22-youtube-short-todays-number) | "Today's number": the day's real reading as a 14 s Short, a repeatable format | YouTube Shorts | `yt-trailer-202610` (same channel link) | live | Published 2026-10-22, [9HA3NuvkzTU](https://youtube.com/shorts/9HA3NuvkzTU). 4 h: 20 views, 28.6% stayed. Missed the bar |
+| [2026-11-30](#2026-11-30-evening-reading) | November 30 evening reading | YouTube Shorts | `newsworthy-nov30-reading-3d-01` | Published | Seven-day audience comparison due December 7 at 7:04 p.m. Eastern. |
 
 ## Owner decisions
 
@@ -387,3 +388,9 @@ number, a contrast with a louder headline), not the length.
 **Status.** Produced and checked locally; not published and no advertising spend. The new hooks have no performance results. The reported win for the original B remains the reason for using it as the control; no metric or numerical lift was supplied.
 
 **Next.** Compare each new opening with the original B under comparable audiences, placement, copy, destination and attribution. Evaluate purchases for the purchase objective, with retention/click-through as supporting measures. Keep the original winner available throughout the test.
+
+## 2026-11-30 evening reading
+
+At 6:38 p.m. Eastern on November 30, the public web reader showed 5/10 for the significance of the news. Its displayed sentence, updated at 6:04 a.m. Eastern, described House lawmakers’ planned December 1 questioning of Nvidia CEO Jensen Huang. The full sentence is visible in the 14-second film. The clock shows the evening capture time. The closing search phrase is “Newsworthy: Calm News.” [Watch the Short](https://www.youtube.com/shorts/JdRpAUKdqqY).
+
+The campaign token is `newsworthy-nov30-reading-3d-01`. Compare stayed-to-watch rate and seven-day views with the earlier 2D Newsworthy Short on December 7 at 7:04 p.m. Eastern. The download check follows the first 72 hours.
