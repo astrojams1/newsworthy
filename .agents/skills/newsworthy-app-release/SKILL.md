@@ -27,8 +27,8 @@ with `S=vendor/skills/skills/app-release/scripts` (or `npm run ledger`, `npm run
 - Ledgers: gates in [store/ledger.json](../../../store/ledger.json) (view [store/ledger.md](../../../store/ledger.md)).
   Builds, spend, runs and lessons go in [the build ledger](../../../store/builds/ledger.md), append-only. Read both
   first: `node $S/ledger.mjs status`, then this month's row and Lessons.
-- Kind of app: a paid news app (the shared `references/app-types.md`, News and Paid downloads). The route and the
-  history of the store setup are in [docs/mobile-release.md](../../../docs/mobile-release.md).
+- Kind of app: a paid news app (the shared `references/app-types.md`, News and Paid downloads). The route is in
+  [docs/mobile-release.md](../../../docs/mobile-release.md).
 
 ## Facts
 
@@ -44,8 +44,7 @@ with `S=vendor/skills/skills/app-release/scripts` (or `npm run ledger`, `npm run
 
 ## The Expo free plan's caps
 
-Nothing builds in EAS. iOS store builds are archived on the Mac (since 14 October), and Android bundles are built
-there too (since 15 October). The caps still limit sandboxes and MCP calls, and builds if a cloud build is ever needed
+Nothing builds in EAS: iOS store builds are archived on the Mac, and Android bundles are built there too. The caps still limit sandboxes and MCP calls, and builds if a cloud build is ever needed
 again.
 
 | Cap | What uses it | When it is gone |
@@ -74,12 +73,11 @@ change reaches testers only in a new build.
 
 ## Native verification specific to Newsworthy
 
-- **Local simulator route** (Xcode 27, 11 October). Run `CI=1 npx expo prebuild -p ios --no-install`, then
+- **Local simulator route.** Run `CI=1 npx expo prebuild -p ios --no-install`, then
   `LANG=en_US.UTF-8 pod install`. Then make a Release simulator build of `Newsworthy.xcworkspace` scheme `Newsworthy`
   with `ARCHS=arm64 ONLY_ACTIVE_ARCH=YES`, widget included. It takes about 15 minutes. Do it in a worktree under
   `.worktrees/` and remove it after, because `ios/` and `build/` are large.
-- **UIScene.** `plugins/with-scene-lifecycle.js` adopts it through Expo's `ExpoAppSceneDelegate`. Since 14 October the
-  Xcode 27 build launches on iOS 27.0 and 18.4. The crash comes back if a prebuild leaves `AppDelegate.swift` creating
+- **UIScene.** `plugins/with-scene-lifecycle.js` adopts it through Expo's `ExpoAppSceneDelegate`. The launch crash comes back if a prebuild leaves `AppDelegate.swift` creating
   its own window, or leaves the Info.plist without `UIApplicationSceneManifest`.
 - **Widgets.**
   - Keep normal simulator ad-hoc signing and Xcode-generated entitlements when you verify AppIntent widgets. An
@@ -103,9 +101,9 @@ change reaches testers only in a new build.
   - Stop the sandbox the moment you are done.
 
   MCP exhaustion can block `sandbox_stop`. The EAS CLI GraphQL schema's `sandbox.stopSandbox(sandboxId:)` stopped and
-  verified one with the same Expo credential (1 October).
+  verified one with the same Expo credential.
 - **Watch a build's log, not just its status.** Cloud build 22 compiled in six minutes, then sat in "Uploading
-  application archive" until the 45-minute limit cancelled it (1 October). Fifteen minutes stuck in that phase will
+  application archive" until the 45-minute limit cancelled it. Fifteen minutes stuck in that phase will
   not finish. Ask the owner before rebuilding.
 
 ## Store specifics
@@ -116,7 +114,7 @@ change reaches testers only in a new build.
   (`store/apple-review-resubmission-<date>-build<N>.json`) and record `apple.review`.
 - **Guideline 4.2** was answered by shipping more on-device function (the timeline on by default, build 27).
 - **Google News policy.** Version 16 was rejected under News and Magazines until Settings showed the publisher.
-  Version 17 went to review with Settings > Publisher (19 October). Keep the publisher, contact and ownership in the
+  Version 17 went to review with Settings > Publisher. Keep the publisher, contact and ownership in the
   app.
 - **Play listing and artwork.** Render with `store/scripts/render-google-play.mjs`, then run
   `node $S/play.mjs images` (with the owner's OK). Save console listing edits with **Save**, never "Save as draft",

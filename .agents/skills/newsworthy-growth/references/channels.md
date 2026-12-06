@@ -34,8 +34,8 @@ Every App Store surface Apple offers, and the channels outside it. Read the row 
   Check Viewed vs. swiped away after two days. The first second decides it. Frame and check every Short with the
   [YouTube Shorts skill](../../../../vendor/skills/skills/youtube-shorts/SKILL.md). YouTube's controls cover the top,
   the right edge and the bottom of the video, and the phone crops the sides.
-- **Communities.** Hacker News (Show HN): the hook is the engineering story in `AGENTS.md`, a rater measured for its
-  own noise and stories that age. Reddit and Product Hunt: read each community's self-promotion rules first and post
+- **Communities.** Hacker News (Show HN): the hook is the engineering story told in `src/current.js` and `src/story.js`,
+  a rater measured for its own noise and stories that age. Reddit and Product Hunt: read each community's self-promotion rules first and post
   as the maker. A free weekend is its own post on deal communities.
 - **Press and creators.** Apple-focused sites, newsletters and creators get one paragraph, the trailer, a promo code
   and the App Store link. Pitch on news days.
