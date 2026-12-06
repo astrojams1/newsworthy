@@ -54,7 +54,7 @@ host in the simulator; widgets require custom builds and cannot be tested in it.
 **Current status, 6 December 2026.** Version 1.0.5 (build 36), with the More apps row in Settings
 and the anonymous first-open count, is the App Store release (App Store Connect:
 READY_FOR_DISTRIBUTION). 1.0.6, which adds Pipsqueak to the bundled More apps list and ships the
-new English subtitle, is being prepared for App Review (release on approval);
+new English subtitle, is waiting for App Review as build 37 (release on approval);
 `store/ledger.md` has its gates. **21 October 2026:** version 1.0.0 (build 27) was approved and
 is on sale on the [App Store](https://apps.apple.com/app/id6812519450) in all 175
 territories at US$1.00 (released 10:58 UTC). Android is not public: version 17
