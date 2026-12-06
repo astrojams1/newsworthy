@@ -102,8 +102,8 @@ performed and remaining device/assistive-technology release checks.
 
 **Release status.** Newsworthy for iPhone and iPad has been
 [on the App Store](https://apps.apple.com/app/id6812519450) since 21 October
-2026, at version 1.0.4 (build 34, which may ask for a rating after a completed share) by 24 November;
-1.0.5 (build 36), with the More apps row and the anonymous first-open count, is waiting for App Review (since 26 November, release on approval); a one-time US$1 download with local store equivalents in all 175
+2026, at version 1.0.5 (build 36, with the More apps row in Settings and the anonymous first-open count) by 6 December;
+1.0.6, which adds Pipsqueak to the More apps list and carries a new English subtitle, is being prepared for App Review (release on approval); a one-time US$1 download with local store equivalents in all 175
 territories. Android is not public: version 17 is on Google Play closed testing,
 and production access has not been applied for. The
 [store release hub](store/README.md) keeps listing copy, screenshots, editable
