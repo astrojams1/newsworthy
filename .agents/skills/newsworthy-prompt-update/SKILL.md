@@ -44,8 +44,6 @@ Repository rules and approval holds outrank this skill.
 
 ### Establish the change
 
-- **Start from main.** Fetch `origin` and inspect `origin/main` before you build anything. Preserve local work. Use the
-  checkout's `.worktrees/<task-name>/` policy when you isolate work.
 - **Read the current state.** Inspect `latestVersion()` and `renderPrompt()` in `src/prompts.js`, the frozen hashes in
   `test/prompt-rules.test.js`, and the live prompt when you can reach it. Take the next version from the registry,
   never from memory.
@@ -107,9 +105,7 @@ calibration examples.
 - **Test.** Run `npm test` before pushing. For real UI changes, also follow the design and native verification rules
   in `AGENTS.md`. Prompt-only work is not a native build verification. Review the diff for credentials and unrelated
   files.
-- **Merge.** Open a PR into `main`. Never push directly to it. Merge once required checks pass and review comments are
-  answered. Don't stop at the open PR to ask. Preview builds are skipped, so an absent preview is not production
-  verification.
+- **Merge** as `AGENTS.md` says. Preview builds are skipped, so an absent preview is not production verification.
 - **Verify production.** After merge, check the production deployment. Fetch `/api/prompt` and `/api/instructions`
   with curl and the caller token header. Compare the decoded prompt text, version and computed digest with the merged
   registry. Check that the caller descriptions agree. Don't submit a fake reading or trigger a paid rating just to
@@ -118,8 +114,6 @@ calibration examples.
   establishes adoption. Report it as pending if none has arrived. Don't claim output quality from version metadata
   alone. If deployment or authentication blocks a check, report that specific check as outstanding rather than
   claiming success.
-- **Clean up.** Remove only this task's finished worktree. First confirm its commits are merged and no active process
-  uses it. Save useful uncommitted or ignored files. Never force cleanup of unfinished work.
 
 ## Ledger
 

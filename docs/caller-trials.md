@@ -13,22 +13,11 @@ here.
 
 ## How a trial reading is kept off the page
 
-The server decides by token, not by anything the caller sends. Each trial has
-its own token, configured in `TRIAL_CALLERS` as comma-separated `name=token`
-pairs (`haiku-5-5=…,sonnet-5-5=…`). A request carrying one reads
-`/api/instructions`, `/api/prompt` and `/api/developments` like the live
-caller. Its `POST /api/readings` and `POST /api/runs` are stored in
-`trial_readings` and `trial_runs`, not `ratings` and `caller_runs`, under the
-trial's name (`cohort`). A run report links only to its own trial's reading. A trial reading is validated and judged exactly as a live
-one, against the live record. It proposes no merge, sends no push, does not
-suppress the cron and is in no history, chart or board. Its proposed
-`same_story` is kept as data. The response says `"trial": true` and names the trial.
-
-Separate tables rather than a flag on `ratings`: some twenty queries read
-`ratings`, and one that forgot the flag would put the candidate on the front
-page. Authenticated reads with a trial token are logged as `trial:<name>`, so the
-caller review can tell them from the live caller's. Rows stored before trials
-had names all came from the Haiku trial and are filed under `haiku-5-5`.
+The server decides by token, never by anything the caller sends: each trial's token is a `name=token` pair in
+`TRIAL_CALLERS`. A trial reads the same endpoints as the live caller, and its readings and run reports go to
+`trial_readings` and `trial_runs`, never `ratings` and `caller_runs`. Keep them in separate tables rather than a flag
+on `ratings`: some twenty queries read `ratings`, and one that forgot the flag would put the candidate on the front
+page.
 
 ## Review
 
@@ -36,22 +25,9 @@ had names all came from the Haiku trial and are filed under `haiku-5-5`.
 ADMIN_TOKEN=… node scripts/trial-compare.mjs --hours 72
 ```
 
-It reads `GET /api/admin/trials` and prints, for each trial (`--cohort` picks
-one), the agreement summary and each hour side by side, with the caller review's flags (unverified prompt,
-unjudged, over 135 characters, outlet named, market forecast, agentless
-passive). Each trial reading is paired with the live reading nearest in time
-within 30 minutes; an hour with no live reading is left unpaired. Judgements
-agree when both name the same development. A trial that names the live
-reading's newly opened development counts as agreeing with "new", because the
-trial usually reads the record after that hour's live reading is stored.
-
-Agreement measures similarity to the live caller, not correctness. Where the
-two disagree, read both sentences against the news. Read the trial's run
-reports too: they say what it searched and why it chose its story.
-
-Cost comes from the Routine sessions themselves, not from this app, which
-records no usage for external readings. `get_session` on a run's session (the
-trigger's `last_run.session_id`) reports `usage.cost_usd` at list prices.
+Agreement measures similarity to the live caller, not correctness. Where the two disagree, read both sentences
+against the news, and read the trial's run reports. Cost comes from the Routine sessions (`get_session` reports
+`usage.cost_usd`), not from this app.
 
 ## The live caller
 
