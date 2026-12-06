@@ -635,3 +635,31 @@ No cloud build, sandbox or spend.
 | `issue.standard.more-apps` | `standards.mjs audit` and `submit --confirm` refused: the list lacked Giraffe Stretch, which went live on the Ouro team after build 35 | #298 regenerated the list | Audit passes at `59702fb`; build 36's bundle carries it |
 
 Not run: `npm run check:android-widget` (needs the cloud toolchain this Mac lacks; Android only).
+
+
+## 2026-12-06: version 1.0.6, build 37 to App Review (daily review run app-review-daily-20261206T170518Z)
+
+1.0.5 (build 36, from `59702fb`) is live. The sweep offered Newsworthy as a `listing` candidate: #305 changed the
+en-US subtitle to "How big is the news right now?", which Apple takes only with a new version. `standards.mjs audit`
+then refused on the More apps list, which lacked Pipsqueak (Ouro, live), so the version is not metadata-only. #306
+regenerated `apps/client/lib/moreAppsCatalog.ts` with `more-apps.mjs write --ts` from astrojams1/app-sites `8ae266b`
+(eleven apps: Pipsqueak added, four apps' lines refreshed), raised the version to 1.0.6, set What's New in en-US and all
+24 languages to name the list change, led the Review Notes with 1.0.6's changes and the subtitle (3,995 of 4,000
+characters) and moved `vendor/skills` to `c04fd63`. `npm test` (497 pass, 1 skipped), `npm run test:design` (114),
+`npm run check:app` and CI passed; production served the merge commit (`/healthz` `4d11e87`). Local Xcode archive from
+clean merge commit `4d11e87e577a4e5d78d2777a0e8055bc69493442`, Xcode 27A9275, iphoneos27.1, `.ipa` SHA-256
+`300e90de86ae54cce07c6303bdb8b09107da85c33099d0f2f882e8b4425a798c`; its `main.jsbundle` carries Pipsqueak and its App
+Store id. Validated, uploaded, processed VALID; in Release QA, internal `IN_BETA_TESTING`, one tester, What to Test set;
+no external group exists. `asc.mjs listing` created 1.0.6 and read back all 24 languages; review details saved;
+screenshots kept (COMPLETE; none shows More apps) and the preview kept (no scene shows More apps; every on-screen line
+still in its source); App Privacy `check` passed against the public page; no events in store data. Build 37 attached;
+`submit --confirm`: submission `2d53e871-e00e-4821-bda1-426bd8746990`; version and submission read
+`WAITING_FOR_REVIEW`, build 37, `AFTER_APPROVAL`. The row was not toured on a simulator again: the change is entries in
+the generated list, and 2026-11-24's XCUITest tour covered the row. No cloud build, sandbox or spend.
+
+| Issue | Symptom and cause | Fix | Verified |
+| --- | --- | --- | --- |
+| `issue.standard.more-apps` | `standards.mjs audit` refused: the list lacked Pipsqueak, live on the Ouro team since build 36 | #306 regenerated the list | Audit passes at `4d11e87`; build 37's bundle carries it |
+| (review notes length) | Adding 1.0.6's paragraph took the notes to 4,240 characters, over Apple's 4,000 | Tightened the 1.0.4/1.0.5 paragraphs and two setup lines in #306 | `review-details` saved and verified 3,995 characters |
+
+Not run: `npm run check:android-widget` (needs the cloud toolchain this Mac lacks; Android only).

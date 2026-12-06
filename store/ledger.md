@@ -1,6 +1,6 @@
 # Newsworthy release ledger
 
-Updated: 2026-11-26T18:40:34+00:00
+Updated: 2026-12-06T17:29:31+00:00
 
 Repository: https://github.com/astrojams1/newsworthy
 
@@ -22,12 +22,12 @@ Generated from `ledger.json` by the app-release skill's `ledger.mjs`; never edit
 | apple.dsa | done | user | observed | 2026-09-16 | Digital Services Act compliance Active; Apple says current regulatory requirements completed. | — |
 | apple.privacy | done | agent | observed | 2026-11-26 | App Privacy published with Usage Data > Product Interaction (Analytics, not linked, not tracking) | None |
 | apple.review-contact | done | agent | observed | 2026-09-16 | Updated Apple review notes for the Privacy and Support footer and explicit no-login behavior; existing contact fields preserved. | — |
-| apple.listing | done | agent | observed | 2026-11-19 | 1.0.4 listing saved and read back: en-US What's New names the rating prompt; 24 listing languages created (App Info and version localizations) with What's New for 1.0.4; review notes 3,933 chars saved; screenshots, previews, header and search creative carried over unchanged (no screen changed); secondary category Lifestyle | — |
+| apple.listing | done | agent | observed | 2026-12-06 | 1.0.6 listing: en-US subtitle 'How big is the news right now?' (#305); What's New in en-US and 24 languages names Pipsqueak in More apps; Review Notes lead with 1.0.6 changes (3,995 chars). Screenshots and preview kept: no captured screen or preview scene shows the More apps list. Not metadata-only: the More apps list changed in the bundle. | — |
 | apple.build | done | agent | observed | 2026-11-24 | Build 35, version 1.0.5, archived locally from clean merge commit ae5de53b6c59f8d8f86bf83a933f0295e362e196 (PR #295), Xcode 27A9275, iphoneos27.1, .ipa SHA-256 3e38846a4761c6a389e8abfc829cc15070cd5e365d17b1e658cdbe111f59970b; validated, uploaded, processed VALID. | — |
 | apple.native | done | agent | observed | 2026-09-16 | Replacement native UI checked on iPhone 16 Pro Max and iPad Pro 13-inch iOS 18.3: light/dark, no About, footer links, iPad share popover, iPhone small/medium widgets and small tap-to-open. | — |
-| apple.upload | done | agent | observed | 2026-11-19 | Build 34 uploaded with altool; App Store Connect processed it VALID, USESNONEXEMPTENCRYPTION 0 | — |
+| apple.upload | done | agent | observed | 2026-12-06 | 1.0.6 build 37: local Xcode 27A9275 archive of clean merge commit 4d11e87e577a4e5d78d2777a0e8055bc69493442, ipa sha256 300e90de86ae54cce07c6303bdb8b09107da85c33099d0f2f882e8b4425a798c; validated, uploaded, VALID; in Release QA, internal IN_BETA_TESTING, What to Test set. | — |
 | apple.availability | done | agent | observed | 2026-09-16 | Created availability for all 175 Apple territories; all enabled, no preorder, new territories enabled. Automatic release after approval retained. | — |
-| apple.review | waiting_provider | provider | observed | 2026-11-26 | 1.0.5 (build 36) WAITING_FOR_REVIEW, AFTER_APPROVAL | Read Apple's review outcome for 1.0.5 |
+| apple.review | waiting_provider | provider | observed | 2026-12-06 | 1.0.5 (36) is live (READY_FOR_DISTRIBUTION). 1.0.6 build 37 submitted: submission 2d53e871-e00e-4821-bda1-426bd8746990 WAITING_FOR_REVIEW, version WAITING_FOR_REVIEW, releaseType AFTER_APPROVAL, build 37 attached. | Read Apple's review outcome for 1.0.6 (asc.mjs status) |
 | apple.release | done | provider | observed | 2026-10-21 | 2026-10-21: Newsworthy 1.0.0 (build 27) is on sale in all 175 territories after the owner completed the Paid Apps Agreement banking; public US App Store page live. | — |
 | google.identity | done | user | observed | 2026-09-16 | Registration fee paid and Play Console reports identity successfully verified. | — |
 | google.device | done | user | observed | 2026-10-15 | 2026-10-15: after the owner verified the new phone in the Play Console mobile app, the 'Verify that you have access to an Android mobile device' task no longer appears on the AstroJams home page (checked in the built-in browser). | — |
@@ -115,7 +115,7 @@ Generated from `ledger.json` by the app-release skill's `ledger.mjs`; never edit
 | issue.localized-whatsnew-1.0.4 | done | agent | observed | 2026-11-19 | The 24 listing languages' What's New drafts (2026-11-18) said the app had not changed, false for 1.0.4. #287 rewrote each to name the rating prompt and the new language page; listing saved and read back all 24 | — |
 | issue.privacy-copy-channel | done | agent | observed | 2026-11-24 | The privacy page said the first-open message tells whether the app came from the App Store; the Expo app sends only debug or unknown. Fixed in #295 and served in production (healthz ae5de53). | — |
 | issue.simctl-screenshot-path | done | agent | observed | 2026-11-24 | simctl io screenshot into the QA folder or scratchpad failed (Operation not permitted) under the session sandbox; writing into the device's data/tmp and moving the file worked, and the XCUITest tour's shots came from its xcresult. | — |
-| issue.standard.more-apps | done | agent | observed | 2026-11-26 | More apps list was missing Giraffe Stretch (Ouro, live 1.0); regenerated and shipped in build 36 | None |
+| issue.standard.more-apps | done | agent | observed | 2026-12-06 | 1.0.6: standards audit found the bundled More apps list missing Pipsqueak (Ouro, live). #306 regenerated moreAppsCatalog.ts from app-sites 8ae266b (11 apps); audit passes at 4d11e87 and build 37's main.jsbundle carries Pipsqueak (App Store id 6829277120). | — |
 
 ## Product verification gates
 
@@ -4824,3 +4824,39 @@ Next: Read Apple's review outcome for 1.0.5
 - 2026-11-26 app-review-daily-20261126T170553Z: review-sweep read 1.0.5 WAITING_FOR_REVIEW AFTER_APPROVAL, submission 039b8432 WAITING_FOR_REVIEW (evidence/app-review-daily-20261126T170553Z-opus-readback.json)
 
 Next: Read Apple's review outcome for 1.0.5
+
+### 495. issue.standard.more-apps — done
+
+2026-12-06T17:29:30+00:00 · observed · agent
+
+1.0.6: standards audit found the bundled More apps list missing Pipsqueak (Ouro, live). #306 regenerated moreAppsCatalog.ts from app-sites 8ae266b (11 apps); audit passes at 4d11e87 and build 37's main.jsbundle carries Pipsqueak (App Store id 6829277120).
+
+- standards.mjs audit 2026-12-06 pass at 4d11e87
+- https://github.com/astrojams1/newsworthy/pull/306
+
+### 496. apple.upload — done
+
+2026-12-06T17:29:30+00:00 · observed · agent
+
+1.0.6 build 37: local Xcode 27A9275 archive of clean merge commit 4d11e87e577a4e5d78d2777a0e8055bc69493442, ipa sha256 300e90de86ae54cce07c6303bdb8b09107da85c33099d0f2f882e8b4425a798c; validated, uploaded, VALID; in Release QA, internal IN_BETA_TESTING, What to Test set.
+
+- /Volumes/ssd/builds/xcode/newsworthy/release/37/summary.json
+- asc.mjs status 2026-12-06: build 37 VALID
+
+### 497. apple.listing — done
+
+2026-12-06T17:29:31+00:00 · observed · agent
+
+1.0.6 listing: en-US subtitle 'How big is the news right now?' (#305); What's New in en-US and 24 languages names Pipsqueak in More apps; Review Notes lead with 1.0.6 changes (3,995 chars). Screenshots and preview kept: no captured screen or preview scene shows the More apps list. Not metadata-only: the More apps list changed in the bundle.
+
+- asc.mjs listing and review-details 2026-12-06 saved and verified; status: localizations 1.0.6 all 24 match
+
+### 498. apple.review — waiting_provider
+
+2026-12-06T17:29:31+00:00 · observed · provider
+
+1.0.5 (36) is live (READY_FOR_DISTRIBUTION). 1.0.6 build 37 submitted: submission 2d53e871-e00e-4821-bda1-426bd8746990 WAITING_FOR_REVIEW, version WAITING_FOR_REVIEW, releaseType AFTER_APPROVAL, build 37 attached.
+
+- /Volumes/ssd/projects/app-release-daily/evidence/app-review-daily-20261206T170518Z-newsworthy-1.0.6-readback.json
+
+Next: Read Apple's review outcome for 1.0.6 (asc.mjs status)

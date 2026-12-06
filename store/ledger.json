@@ -9,7 +9,7 @@
     "android"
   ],
   "created_at": "2026-09-16T03:31:16+00:00",
-  "updated_at": "2026-11-26T18:40:34+00:00",
+  "updated_at": "2026-12-06T17:29:31+00:00",
   "steps": {
     "scope": {
       "state": "done",
@@ -125,12 +125,12 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "1.0.4 listing saved and read back: en-US What's New names the rating prompt; 24 listing languages created (App Info and version localizations) with What's New for 1.0.4; review notes 3,933 chars saved; screenshots, previews, header and search creative carried over unchanged (no screen changed); secondary category Lifestyle",
+      "summary": "1.0.6 listing: en-US subtitle 'How big is the news right now?' (#305); What's New in en-US and 24 languages names Pipsqueak in More apps; Review Notes lead with 1.0.6 changes (3,995 chars). Screenshots and preview kept: no captured screen or preview scene shows the More apps list. Not metadata-only: the More apps list changed in the bundle.",
       "evidence": [
-        "asc.mjs listing/review-details/status 2026-11-19: localizations 1.0.4 all 24 match store data"
+        "asc.mjs listing and review-details 2026-12-06 saved and verified; status: localizations 1.0.6 all 24 match"
       ],
       "next_action": "",
-      "updated_at": "2026-11-19T18:35:50+00:00"
+      "updated_at": "2026-12-06T17:29:31+00:00"
     },
     "apple.build": {
       "state": "done",
@@ -159,12 +159,13 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "Build 34 uploaded with altool; App Store Connect processed it VALID, USESNONEXEMPTENCRYPTION 0",
+      "summary": "1.0.6 build 37: local Xcode 27A9275 archive of clean merge commit 4d11e87e577a4e5d78d2777a0e8055bc69493442, ipa sha256 300e90de86ae54cce07c6303bdb8b09107da85c33099d0f2f882e8b4425a798c; validated, uploaded, VALID; in Release QA, internal IN_BETA_TESTING, What to Test set.",
       "evidence": [
-        "asc.mjs status 2026-11-19: build 34 VALID"
+        "/Volumes/ssd/builds/xcode/newsworthy/release/37/summary.json",
+        "asc.mjs status 2026-12-06: build 37 VALID"
       ],
       "next_action": "",
-      "updated_at": "2026-11-19T18:35:49+00:00"
+      "updated_at": "2026-12-06T17:29:30+00:00"
     },
     "apple.availability": {
       "state": "done",
@@ -181,12 +182,12 @@
       "state": "waiting_provider",
       "owner": "provider",
       "basis": "observed",
-      "summary": "1.0.5 (build 36) WAITING_FOR_REVIEW, AFTER_APPROVAL",
+      "summary": "1.0.5 (36) is live (READY_FOR_DISTRIBUTION). 1.0.6 build 37 submitted: submission 2d53e871-e00e-4821-bda1-426bd8746990 WAITING_FOR_REVIEW, version WAITING_FOR_REVIEW, releaseType AFTER_APPROVAL, build 37 attached.",
       "evidence": [
-        "2026-11-26 app-review-daily-20261126T170553Z: review-sweep read 1.0.5 WAITING_FOR_REVIEW AFTER_APPROVAL, submission 039b8432 WAITING_FOR_REVIEW (evidence/app-review-daily-20261126T170553Z-opus-readback.json)"
+        "/Volumes/ssd/projects/app-release-daily/evidence/app-review-daily-20261206T170518Z-newsworthy-1.0.6-readback.json"
       ],
-      "next_action": "Read Apple's review outcome for 1.0.5",
-      "updated_at": "2026-11-26T18:40:34+00:00"
+      "next_action": "Read Apple's review outcome for 1.0.6 (asc.mjs status)",
+      "updated_at": "2026-12-06T17:29:31+00:00"
     },
     "apple.release": {
       "state": "done",
@@ -1414,12 +1415,13 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "More apps list was missing Giraffe Stretch (Ouro, live 1.0); regenerated and shipped in build 36",
+      "summary": "1.0.6: standards audit found the bundled More apps list missing Pipsqueak (Ouro, live). #306 regenerated moreAppsCatalog.ts from app-sites 8ae266b (11 apps); audit passes at 4d11e87 and build 37's main.jsbundle carries Pipsqueak (App Store id 6829277120).",
       "evidence": [
-        "2026-11-26 app-review-daily-20261126T170553Z: standards.mjs audit MISSING more-apps (missing giraffe-stretch); PR #298 merged 59702fb7 (more-apps.mjs write --ts from app-sites 6efcd0f, 10 apps); audit passes at 59702fb7; build 36 main.jsbundle carries Giraffe Stretch, its line and id6828973581; production web deploy of 59702fb7 Vercel success, site 200"
+        "standards.mjs audit 2026-12-06 pass at 4d11e87",
+        "https://github.com/astrojams1/newsworthy/pull/306"
       ],
-      "next_action": "None",
-      "updated_at": "2026-11-26T18:36:46+00:00"
+      "next_action": "",
+      "updated_at": "2026-12-06T17:29:30+00:00"
     },
     "apple.build-1.0.5": {
       "state": "done",
@@ -9328,6 +9330,72 @@
         ],
         "next_action": "Read Apple's review outcome for 1.0.5",
         "updated_at": "2026-11-26T18:40:34+00:00"
+      }
+    },
+    {
+      "sequence": 495,
+      "at": "2026-12-06T17:29:30+00:00",
+      "gate": "issue.standard.more-apps",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "1.0.6: standards audit found the bundled More apps list missing Pipsqueak (Ouro, live). #306 regenerated moreAppsCatalog.ts from app-sites 8ae266b (11 apps); audit passes at 4d11e87 and build 37's main.jsbundle carries Pipsqueak (App Store id 6829277120).",
+        "evidence": [
+          "standards.mjs audit 2026-12-06 pass at 4d11e87",
+          "https://github.com/astrojams1/newsworthy/pull/306"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-06T17:29:30+00:00"
+      }
+    },
+    {
+      "sequence": 496,
+      "at": "2026-12-06T17:29:30+00:00",
+      "gate": "apple.upload",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "1.0.6 build 37: local Xcode 27A9275 archive of clean merge commit 4d11e87e577a4e5d78d2777a0e8055bc69493442, ipa sha256 300e90de86ae54cce07c6303bdb8b09107da85c33099d0f2f882e8b4425a798c; validated, uploaded, VALID; in Release QA, internal IN_BETA_TESTING, What to Test set.",
+        "evidence": [
+          "/Volumes/ssd/builds/xcode/newsworthy/release/37/summary.json",
+          "asc.mjs status 2026-12-06: build 37 VALID"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-06T17:29:30+00:00"
+      }
+    },
+    {
+      "sequence": 497,
+      "at": "2026-12-06T17:29:31+00:00",
+      "gate": "apple.listing",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "1.0.6 listing: en-US subtitle 'How big is the news right now?' (#305); What's New in en-US and 24 languages names Pipsqueak in More apps; Review Notes lead with 1.0.6 changes (3,995 chars). Screenshots and preview kept: no captured screen or preview scene shows the More apps list. Not metadata-only: the More apps list changed in the bundle.",
+        "evidence": [
+          "asc.mjs listing and review-details 2026-12-06 saved and verified; status: localizations 1.0.6 all 24 match"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-06T17:29:31+00:00"
+      }
+    },
+    {
+      "sequence": 498,
+      "at": "2026-12-06T17:29:31+00:00",
+      "gate": "apple.review",
+      "result": {
+        "state": "waiting_provider",
+        "owner": "provider",
+        "basis": "observed",
+        "summary": "1.0.5 (36) is live (READY_FOR_DISTRIBUTION). 1.0.6 build 37 submitted: submission 2d53e871-e00e-4821-bda1-426bd8746990 WAITING_FOR_REVIEW, version WAITING_FOR_REVIEW, releaseType AFTER_APPROVAL, build 37 attached.",
+        "evidence": [
+          "/Volumes/ssd/projects/app-release-daily/evidence/app-review-daily-20261206T170518Z-newsworthy-1.0.6-readback.json"
+        ],
+        "next_action": "Read Apple's review outcome for 1.0.6 (asc.mjs status)",
+        "updated_at": "2026-12-06T17:29:31+00:00"
       }
     }
   ],
