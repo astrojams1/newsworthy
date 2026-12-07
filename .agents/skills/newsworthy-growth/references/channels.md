@@ -35,8 +35,9 @@ Every App Store surface Apple offers, and the channels outside it. Read the row 
   [YouTube Shorts skill](../../../../vendor/skills/skills/youtube-shorts/SKILL.md). YouTube's controls cover the top,
   the right edge and the bottom of the video, and the phone crops the sides.
 - **Communities.** Hacker News (Show HN): the hook is the engineering story told in `src/current.js` and `src/story.js`,
-  a rater measured for its own noise and stories that age. Reddit and Product Hunt: read each community's self-promotion rules first and post
-  as the maker. A free weekend is its own post on deal communities.
+  a rater measured for its own noise and stories that age. Product Hunt: read its self-promotion rules first and post
+  as the maker. A free weekend is its own post on deal communities. Never Reddit: no post, comment or reply there, and
+  no draft for the owner to post (owner, 2026-12-06: "no reddit posts. reddit sucks"). Reading it for research is fine.
 - **Press and creators.** Apple-focused sites, newsletters and creators get one paragraph, the trailer, a promo code
   and the App Store link. Pitch on news days.
 - **The number of the day.** The app makes a fresh, shareable reading every hour, and the share card exists. A

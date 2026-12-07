@@ -53,6 +53,9 @@ Decided:
 - Live Activities for a big development: no (owner, 2026-10-21).
 - An in-app event for a news moment the app covers, such as election night:
   no (owner, 2026-10-21). In-app events stay for real app updates.
+- Reddit: closed (owner, 2026-12-06, asked to post a Reddit draft for another
+  app: "no reddit posts. reddit sucks"). No post, comment or reply there and no
+  draft for him to post. Reading Reddit for user research is fine.
 
 ## Lessons
 
