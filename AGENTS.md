@@ -1,8 +1,7 @@
 # Newsworthy
 
-World news, rated by significance: a score from 1 to 10, one sentence explaining it, and an update time.
+World news, rated by significance: a score from 1 to 10, one sentence explaining it, and an update time. Expo app in apps/client (web, iOS, Android); API on Vercel (src/server.js). No feed, subscriptions, in-app purchases, ads, or engagement, addiction or growth-hacking tactics.
 
-- No feed, subscriptions, in-app purchases, ads, or engagement, addiction or growth-hacking tactics.
 - Preserve the calm indicator: a number out of 10 and one sentence. Calm presentation never changes the rating
   calibration. Shared claims and copy rules: `docs/product-messaging.md`.
 - This file is capped at 10,000 characters, enforced by `test/agents-md.test.js`. Tighten or remove stale text to
@@ -14,13 +13,9 @@ World news, rated by significance: a score from 1 to 10, one sentence explaining
 ```bash
 npm ci && git submodule update --init vendor/skills
 npm test                      # every test/*.test.js; databases run on PGlite, no cloud database needed
-npm run test:design           # UI changes: the cross-surface design contract
+npm run test:design           # UI changes
 npm run check:app             # TypeScript
-npm run check:android-widget  # compiles the Android widget
-npm start                     # needs DATABASE_URL; NEWSWORTHY_MOCK=1 avoids API calls
 ```
-
-`scripts/cloud-setup.sh` prepares cloud sessions.
 
 ## Workflow
 
@@ -32,12 +27,6 @@ npm start                     # needs DATABASE_URL; NEWSWORTHY_MOCK=1 avoids API
   pass, production verified. Do not stop at an open PR to ask; ask first only for a decision the request left
   open, or when only a proposal was asked for.
 - A push to `main` deploys to production on Vercel. Verify production after merge.
-- Fix bugs and flaky tests as soon as you meet them, in their own PR. Never merge past a failing check or dismiss a
-  failure as "known" or "flaky".
-- Keep extra workspaces in the primary checkout's `.worktrees/<task-name>/` (excluded through `.git/info/exclude`),
-  never in sibling `newsworthy-*` folders or nested in another worktree; use `git worktree add`, `move` and
-  `remove`. Remove a workspace once its changes are merged, after checking for unmerged commits and uncommitted,
-  local-only or ignored files. Never move or remove one an active task is using.
 
 ## Product and design
 
@@ -49,12 +38,6 @@ npm start                     # needs DATABASE_URL; NEWSWORTHY_MOCK=1 avoids API
   establish native visual parity: record native verification and untested states with
   `npm run ledger -- record --gate <id> --summary … [--state …] [--evidence …] [--next …]`.
 - Colors: edit `design/palette.json` and follow "Changing colors" in `design/README.md`.
-- Follow `PROMPT-RULES.md` and use `.agents/skills/newsworthy-prompt-update/SKILL.md` for any prompt change. Never
-  edit a published prompt or alter the scale to fit marketing copy.
-- `src/caller.js` is the single copy of the caller instructions; keep the rating and provenance contract intact.
-  Public facts for AI readers are in `public/llms.txt`.
-- Finished video work commits MP4s, source, assets and review evidence.
-- The timeline and the "New:"/"Update:" labels: `docs/story-timeline.md`, `docs/story-age.md`.
 
 ## Repository skills
 
@@ -86,14 +69,6 @@ updated after (`test/skill-ledgers.test.js`).
   submits score, sentence, `prompt_sha256` and judgement together, then an unchecked report to `/api/runs`. The
   server stamps source, prompt version and judge version itself: what a caller says about itself is not evidence.
   Routine transcripts cannot be read from a session, so review it from stored records.
-- **Rejections stay four**, all for a missing or malformed field. A digest mismatch or a long sentence is never a
-  rejection; a prompt change does not authorize a new one.
-- **A prompt change that seems to have had no effect:** check first for a caller running a stale copy, and judge
-  only readings with `prompt_verified: true`.
-- **Searches are the marginal cost of a run**, so adding a source to the prompt is a cost decision.
-- **Vercel.** An environment change needs a new deployment. `/healthz` reports what the running function sees;
-  check it before debugging anything else. The production branch is under Settings → Environments → Production →
-  Branch Tracking.
 
 ## Signatures and facts (shared rules, James 2026-11-30)
 
