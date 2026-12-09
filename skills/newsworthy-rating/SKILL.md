@@ -35,7 +35,7 @@ archive.
    instructions specify.
 2. **Research** current news, choose the development and score it on the published scale. No successful search means
    no submission.
-3. **Write the final sentence** before you send anything. The total is 140 characters INCLUDING the app's label,
+3. **Write the final sentence** before you send anything. The total is 140 characters including the app's label,
    "New: " or "Update: ". Reserve 8 for it, leaving 132 for the explanation, whichever label it turns out to get.
    Count with a code tool. Don't add a label or timestamp to the submitted explanation. First check the story you are
    reporting for anything newer than the development you named, and report where it stands now: the newer event leads

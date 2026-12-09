@@ -1,6 +1,6 @@
 ---
 name: newsworthy-growth
-description: Plan, run and measure activities that grow Newsworthy's downloads and attention, and log each in docs/growth/ledger.md. Covers every App Store surface Apple offers (featuring nominations, product page and keywords, promotional text, app previews, custom product pages, product page optimization, in-app events, promo codes, pricing moves, Apple Ads, campaign links, Smart App Banners, marketing tools, platform features editors showcase) and everything outside it (YouTube Shorts, TikTok, Reels, Reddit, Hacker News, Product Hunt, press, creators, a daily number to post). Use whenever the owner wants the app to go viral, more downloads or users, a launch, a post, a pitch, ads, or a better listing, even if they only ask what to do next.
+description: Plan, run and measure activities that grow Newsworthy's downloads and attention, and log each in docs/growth/ledger.md. Covers every App Store surface Apple offers (featuring nominations, product page and keywords, promotional text, app previews, custom product pages, product page optimization, in-app events, promo codes, pricing moves, Apple Ads, campaign links, Smart App Banners, marketing tools, platform features editors showcase) and everything outside it (YouTube Shorts, TikTok, Reels, Hacker News, Product Hunt, press, creators, a daily number to post; never Reddit). Use whenever the owner wants the app to go viral, more downloads or users, a launch, a post, a pitch, ads, or a better listing, even if they only ask what to do next.
 ---
 
 # Newsworthy growth
