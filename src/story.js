@@ -596,11 +596,18 @@ export function mockJudgement({ explanation, priors = [], stories = [] }) {
   };
 }
 
+/**
+ * A backstop, not a budget: adaptive thinking counts toward `max_tokens`, so a
+ * tight limit cut replies off mid-thought and stored them unjudged. A reply that
+ * still reaches it is stored unjudged with a note saying so (`judgementFromReply`).
+ */
+export const JUDGE_MAX_TOKENS = 16000;
+
 async function callJudge({ model, message }) {
   const client = new Anthropic();
   return client.messages.create({
     model,
-    max_tokens: 200,
+    max_tokens: JUDGE_MAX_TOKENS,
     // No tools: this reads sentences already stored and never searches. The
     // effort is low because the question is a comparison, not a judgement call
     // about the news itself.
@@ -650,6 +657,27 @@ export async function judgeReading({
     return unjudged(note);
   }
 
+  return judgementFromReply(response, { priors, model });
+}
+
+/**
+ * The columns to store for the judge's reply. Never throws.
+ *
+ * A reply cut off at `max_tokens` or refused is unjudged, with a note naming the
+ * stop reason, rather than parsed: a truncated reply can hold no answer, or a
+ * partial one.
+ */
+export function judgementFromReply(response, { priors = [], model } = {}) {
+  if (response?.stop_reason === 'max_tokens') {
+    const note = `judge reply cut off at max_tokens (${JUDGE_MAX_TOKENS})`;
+    console.warn(note);
+    return unjudged(note);
+  }
+  if (response?.stop_reason === 'refusal') {
+    const note = `judge refused: ${response.stop_details?.category ?? 'no category given'}`;
+    console.warn(note);
+    return unjudged(note);
+  }
   try {
     const text = response.content
       .filter((block) => block.type === 'text')

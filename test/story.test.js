@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   allJudgePrompts, callerJudgement, groupDevelopments, judgeMessage, judgeReading, judgeRecord, judgeVersion,
-  mockJudgement, renderJudgePrompt, similarity, PRIOR_HOURS, priorsBefore,
+  judgementFromReply, JUDGE_MAX_TOKENS, mockJudgement, renderJudgePrompt, similarity, PRIOR_HOURS, priorsBefore,
 } from '../src/story.js';
 import { LOOKBACK_HOURS } from '../src/current.js';
 import { ADMIN_TOKEN, CALLER_TOKEN, PORTS, caller, withServer } from './with-server.js';
@@ -291,6 +291,32 @@ test('a judgement is stored with its version, or the reading is stored unjudged'
   assert.equal(failed.judge_version, null, 'unjudged, not guessed');
   assert.equal(failed.development_of, null);
   assert.match(failed.judge_note, /judge/);
+});
+
+test('a judge reply cut off or refused is stored unjudged, saying why', () => {
+  // Adaptive thinking counts toward max_tokens: the limit is a backstop, not a squeeze.
+  assert.ok(JUDGE_MAX_TOKENS >= 16000);
+  const priors = [row(1, 'Strikes on Larak Island', { development_of: null, story: 'iran-war' })];
+  const reply = (stop_reason, text, extra = {}) => ({
+    stop_reason, model: 'claude-opus-5', usage: { input_tokens: 100, output_tokens: 20 },
+    content: [{ type: 'text', text }], ...extra,
+  });
+  const answer = '{"development_of": 1, "story": "iran-war", "note": "same strikes"}';
+
+  const judged = judgementFromReply(reply('end_turn', answer), { priors, model: 'claude-opus-5' });
+  assert.equal(judged.development_of, 1);
+  assert.equal(judged.judge_version, judgeVersion());
+
+  // Even a parseable answer is not taken from a cut-off reply.
+  const cut = judgementFromReply(reply('max_tokens', answer), { priors, model: 'claude-opus-5' });
+  assert.equal(cut.judge_version, null);
+  assert.equal(cut.development_of, null);
+  assert.match(cut.judge_note, /cut off at max_tokens/);
+
+  const refused = judgementFromReply(reply('refusal', '', { stop_details: { category: 'cyber' } }),
+    { priors, model: 'claude-opus-5' });
+  assert.equal(refused.judge_version, null);
+  assert.match(refused.judge_note, /judge refused: cyber/);
 });
 
 test('similarity is symmetric and bounded', () => {
