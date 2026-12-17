@@ -15,6 +15,14 @@ not public: version 17 is on Google Play closed testing (Alpha), and production
 access has not been applied for. Gates and evidence are in the
 [release ledger](ledger.md); the sections below are earlier records.
 
+## Next Apple gallery
+
+The December 17 store data puts the score and its explanation first on iPhone
+and iPad, followed by the timeline. The eight images and their captions are
+unchanged. The live 1.0.6 gallery still opens on the timeline. Verify both
+orders after the next release. The October receipts below describe the
+earlier upload.
+
 ## Historical resubmission — 1 October 2026
 
 PR #155 is merged. Its production **1.0.0 (26)** was selected, `VALID` and

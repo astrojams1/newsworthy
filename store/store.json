@@ -258,17 +258,17 @@
     {
       "displayType": "APP_IPAD_PRO_3GEN_129",
       "files": [
-        "store/assets/apple/ipad-13/01-timeline-v26.png",
         "store/assets/apple/ipad-13/02-reading-v26.png",
+        "store/assets/apple/ipad-13/01-timeline-v26.png",
         "store/assets/apple/ipad-13/03-appearance-v26.png"
       ]
     },
     {
       "displayType": "APP_IPHONE_67",
       "files": [
+        "store/assets/apple/iphone-6.9/03-reading-v26.png",
         "store/assets/apple/iphone-6.9/01-timeline-v26.png",
         "store/assets/apple/iphone-6.9/02-widget-sizes-v26.png",
-        "store/assets/apple/iphone-6.9/03-reading-v26.png",
         "store/assets/apple/iphone-6.9/04-notifications-v26.png",
         "store/assets/apple/iphone-6.9/05-appearance-v26.png"
       ]

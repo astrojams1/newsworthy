@@ -26,3 +26,9 @@ Facts a run had to look up, each with its source and the date it was checked. Se
   <https://vercel.com/docs/vercel-firewall/vercel-waf/system-bypass-rules>,
   <https://vercel.com/docs/vercel-firewall/vercel-waf/rule-configuration>,
   <https://vercel.com/docs/rest-api/sdk/examples/firewall-management>. Checked 2026-12-03.
+
+## App Store gallery
+
+On 17 December 2026, the [US Apple lookup for Newsworthy](https://itunes.apple.com/lookup?id=6812519450&country=us)
+showed version 1.0.6 released on 8 December. Both galleries opened with the
+timeline. The score appeared third on iPhone and second on iPad.
