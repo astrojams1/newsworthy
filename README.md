@@ -103,7 +103,9 @@ performed and remaining device/assistive-technology release checks.
 **Release status.** Newsworthy for iPhone and iPad has been
 [on the App Store](https://apps.apple.com/app/id6812519450) since 21 October
 2026. Apple released version 1.0.6 (build 37) on 8 December 2026. It adds
-Pipsqueak to the More apps list and updates the English subtitle. Newsworthy
+Pipsqueak to the More apps list and updates the English subtitle. Version 1.0.7
+(build 38), which adds Moment to Meaning to that list and shows the score first
+in the gallery, has been waiting for App Review since 19 December. Newsworthy
 costs US$1 once, with local equivalents in all 175
 territories. Android is not public: version 17 is on Google Play closed testing,
 and production access has not been applied for. The
