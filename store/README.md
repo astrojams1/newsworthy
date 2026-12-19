@@ -19,7 +19,8 @@ access has not been applied for. Gates and evidence are in the
 
 The December 17 store data puts the score and its explanation first on iPhone
 and iPad, followed by the timeline. The eight images and their captions are
-unchanged. The live 1.0.6 gallery still opens on the timeline. Verify both
+unchanged. Version 1.0.7 carries it and has been waiting for App Review since
+December 19. The live 1.0.6 gallery still opens on the timeline. Verify both
 orders after the next release. The October receipts below describe the
 earlier upload.
 

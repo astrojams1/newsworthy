@@ -9,7 +9,7 @@
     "android"
   ],
   "created_at": "2026-09-16T03:31:16+00:00",
-  "updated_at": "2026-12-06T17:29:31+00:00",
+  "updated_at": "2026-12-19T10:43:25+00:00",
   "steps": {
     "scope": {
       "state": "done",
@@ -125,24 +125,23 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "1.0.6 listing: en-US subtitle 'How big is the news right now?' (#305); What's New in en-US and 24 languages names Pipsqueak in More apps; Review Notes lead with 1.0.6 changes (3,995 chars). Screenshots and preview kept: no captured screen or preview scene shows the More apps list. Not metadata-only: the More apps list changed in the bundle.",
+      "summary": "1.0.7 listing: score-first gallery (#313); What's New in en-US and 24 languages names Moment to Meaning in More apps; Review Notes 3,982 characters; all saved and read back",
       "evidence": [
-        "asc.mjs listing and review-details 2026-12-06 saved and verified; status: localizations 1.0.6 all 24 match"
+        "newsworthy-app-review-daily-20261219T093520Z-listing.txt; newsworthy-app-review-daily-20261219T093520Z-review-details.txt"
       ],
       "next_action": "",
-      "updated_at": "2026-12-06T17:29:31+00:00"
+      "updated_at": "2026-12-19T10:43:23+00:00"
     },
     "apple.build": {
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "Build 35, version 1.0.5, archived locally from clean merge commit ae5de53b6c59f8d8f86bf83a933f0295e362e196 (PR #295), Xcode 27A9275, iphoneos27.1, .ipa SHA-256 3e38846a4761c6a389e8abfc829cc15070cd5e365d17b1e658cdbe111f59970b; validated, uploaded, processed VALID.",
+      "summary": "Build 38, version 1.0.7, archived locally from clean merge commit 7c6526d0816a52d9ed86f6f08b4355c808a14faa (PR #314), Xcode 27A9275, iphoneos27.1, .ipa SHA-256 5564139be85efb7b490cb9da0da39cd9fddcfcc79ac9cb92fd67e9d486542d91",
       "evidence": [
-        "/Volumes/ssd/builds/xcode/newsworthy/release/35/summary.json",
-        "/Volumes/ssd/projects/app-release-daily/evidence/newsworthy-app-review-daily-20261124T021053Z/upload.log"
+        "/Volumes/ssd/builds/xcode/newsworthy/release/38/summary.json"
       ],
       "next_action": "",
-      "updated_at": "2026-11-24T03:57:04+00:00"
+      "updated_at": "2026-12-19T10:43:24+00:00"
     },
     "apple.native": {
       "state": "done",
@@ -159,13 +158,12 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "1.0.6 build 37: local Xcode 27A9275 archive of clean merge commit 4d11e87e577a4e5d78d2777a0e8055bc69493442, ipa sha256 300e90de86ae54cce07c6303bdb8b09107da85c33099d0f2f882e8b4425a798c; validated, uploaded, VALID; in Release QA, internal IN_BETA_TESTING, What to Test set.",
+      "summary": "Build 38 validated, uploaded and processed VALID",
       "evidence": [
-        "/Volumes/ssd/builds/xcode/newsworthy/release/37/summary.json",
-        "asc.mjs status 2026-12-06: build 37 VALID"
+        "newsworthy-app-review-daily-20261219T093520Z-validate.txt; newsworthy-app-review-daily-20261219T093520Z-upload.txt"
       ],
       "next_action": "",
-      "updated_at": "2026-12-06T17:29:30+00:00"
+      "updated_at": "2026-12-19T10:43:24+00:00"
     },
     "apple.availability": {
       "state": "done",
@@ -182,12 +180,12 @@
       "state": "waiting_provider",
       "owner": "provider",
       "basis": "observed",
-      "summary": "1.0.5 (36) is live (READY_FOR_DISTRIBUTION). 1.0.6 build 37 submitted: submission 2d53e871-e00e-4821-bda1-426bd8746990 WAITING_FOR_REVIEW, version WAITING_FOR_REVIEW, releaseType AFTER_APPROVAL, build 37 attached.",
+      "summary": "1.0.6 (37) is live (READY_FOR_DISTRIBUTION). 1.0.7 build 38 submitted: submission b76adffa-5a47-43e9-bbf9-4355d95b1a84 and version 70791ff6-9493-4c9e-b01f-d8ae568fcd48 read WAITING_FOR_REVIEW, AFTER_APPROVAL",
       "evidence": [
-        "/Volumes/ssd/projects/app-release-daily/evidence/app-review-daily-20261206T170518Z-newsworthy-1.0.6-readback.json"
+        "newsworthy-app-review-daily-20261219T093520Z-submit.txt; newsworthy-app-review-daily-20261219T093520Z-readback.json"
       ],
-      "next_action": "Read Apple's review outcome for 1.0.6 (asc.mjs status)",
-      "updated_at": "2026-12-06T17:29:31+00:00"
+      "next_action": "Read Apple's review outcome for 1.0.7 (asc.mjs status)",
+      "updated_at": "2026-12-19T10:43:25+00:00"
     },
     "apple.release": {
       "state": "done",
@@ -413,12 +411,12 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "Both Apple screenshot families lead with the actual finite-week timeline. Exact final order, count, COMPLETE states and checksums read back.",
+      "summary": "1.0.7: both families lead with the reading, then the timeline; exact order read back from Apple, every image COMPLETE",
       "evidence": [
-        "store/apple-review-resubmission-2026-10-01-build26.json; store/apple-gallery26-verification.json; store/source/ios-gallery-v26-provenance.json"
+        "newsworthy-app-review-daily-20261219T093520Z-shot-order-pre-submit.txt"
       ],
       "next_action": "",
-      "updated_at": "2026-10-01T11:40:49+00:00"
+      "updated_at": "2026-12-19T10:43:23+00:00"
     },
     "apple.widget-gallery-revision": {
       "state": "done",
@@ -490,13 +488,12 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "Build 35 in Release QA (internal IN_BETA_TESTING, 1 tester), What to Test set. The app has no external TestFlight group (asc.mjs status lists every group: only Release QA).",
+      "summary": "Build 38 in Release QA (internal IN_BETA_TESTING, 1 tester), What to Test set; no external group",
       "evidence": [
-        "/Volumes/ssd/projects/app-release-daily/evidence/newsworthy-app-review-daily-20261124T021053Z/testers.log",
-        "/Volumes/ssd/projects/app-release-daily/evidence/newsworthy-app-review-daily-20261124T021053Z/beta-group-internal.log"
+        "newsworthy-app-review-daily-20261219T093520Z-testers.txt; newsworthy-app-review-daily-20261219T093520Z-betagroup.txt"
       ],
       "next_action": "",
-      "updated_at": "2026-11-24T03:57:05+00:00"
+      "updated_at": "2026-12-19T10:43:24+00:00"
     },
     "google.large-text-build": {
       "state": "done",
@@ -1370,12 +1367,12 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "privacy-label.mjs check passes; submit --confirm accepted",
+      "summary": "Manifests, store data and the published label agree (5 data types); no change needed",
       "evidence": [
-        "2026-11-26 app-review-daily-20261126T170553Z: privacy-label.mjs check pass at 59702fb7"
+        "newsworthy-app-review-daily-20261219T093520Z-privacy.txt"
       ],
-      "next_action": "None",
-      "updated_at": "2026-11-26T18:36:45+00:00"
+      "next_action": "",
+      "updated_at": "2026-12-19T10:43:25+00:00"
     },
     "listing.media-recheck": {
       "state": "done",
@@ -1415,13 +1412,12 @@
       "state": "done",
       "owner": "agent",
       "basis": "observed",
-      "summary": "1.0.6: standards audit found the bundled More apps list missing Pipsqueak (Ouro, live). #306 regenerated moreAppsCatalog.ts from app-sites 8ae266b (11 apps); audit passes at 4d11e87 and build 37's main.jsbundle carries Pipsqueak (App Store id 6829277120).",
+      "summary": "1.0.7: standards audit found the bundled More apps list missing Moment to Meaning (Ouro, live). #314 regenerated moreAppsCatalog.ts from app-sites 610cfaf (12 apps); audit passes at 7c6526d and build 38's main.jsbundle carries Moment to Meaning (App Store id 6823809894).",
       "evidence": [
-        "standards.mjs audit 2026-12-06 pass at 4d11e87",
-        "https://github.com/astrojams1/newsworthy/pull/306"
+        "newsworthy-app-review-daily-20261219T093520Z-audit.log; IPA 38 main.jsbundle"
       ],
       "next_action": "",
-      "updated_at": "2026-12-06T17:29:30+00:00"
+      "updated_at": "2026-12-19T10:43:22+00:00"
     },
     "apple.build-1.0.5": {
       "state": "done",
@@ -1433,6 +1429,17 @@
       ],
       "next_action": "None",
       "updated_at": "2026-11-26T18:36:46+00:00"
+    },
+    "issue.workspace-npm-ci": {
+      "state": "done",
+      "owner": "agent",
+      "basis": "observed",
+      "summary": "First local npm test and test:design failed (41 failures, packages not found): a second npm ci inside the apps/client workspace had pruned the root packages. A root npm ci alone restored them; 516 tests pass, 1 skipped, and 114 design tests pass. Run npm ci only from the repository root.",
+      "evidence": [
+        "newsworthy-app-review-daily-20261219T093520Z-test.log; newsworthy-app-review-daily-20261219T093520Z-design.log"
+      ],
+      "next_action": "",
+      "updated_at": "2026-12-19T10:43:22+00:00"
     }
   },
   "events": [
@@ -9396,6 +9403,150 @@
         ],
         "next_action": "Read Apple's review outcome for 1.0.6 (asc.mjs status)",
         "updated_at": "2026-12-06T17:29:31+00:00"
+      }
+    },
+    {
+      "sequence": 499,
+      "at": "2026-12-19T10:43:22+00:00",
+      "gate": "issue.standard.more-apps",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "1.0.7: standards audit found the bundled More apps list missing Moment to Meaning (Ouro, live). #314 regenerated moreAppsCatalog.ts from app-sites 610cfaf (12 apps); audit passes at 7c6526d and build 38's main.jsbundle carries Moment to Meaning (App Store id 6823809894).",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-audit.log; IPA 38 main.jsbundle"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:22+00:00"
+      }
+    },
+    {
+      "sequence": 500,
+      "at": "2026-12-19T10:43:22+00:00",
+      "gate": "issue.workspace-npm-ci",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "First local npm test and test:design failed (41 failures, packages not found): a second npm ci inside the apps/client workspace had pruned the root packages. A root npm ci alone restored them; 516 tests pass, 1 skipped, and 114 design tests pass. Run npm ci only from the repository root.",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-test.log; newsworthy-app-review-daily-20261219T093520Z-design.log"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:22+00:00"
+      }
+    },
+    {
+      "sequence": 501,
+      "at": "2026-12-19T10:43:23+00:00",
+      "gate": "apple.listing",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "1.0.7 listing: score-first gallery (#313); What's New in en-US and 24 languages names Moment to Meaning in More apps; Review Notes 3,982 characters; all saved and read back",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-listing.txt; newsworthy-app-review-daily-20261219T093520Z-review-details.txt"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:23+00:00"
+      }
+    },
+    {
+      "sequence": 502,
+      "at": "2026-12-19T10:43:23+00:00",
+      "gate": "apple.gallery-order",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "1.0.7: both families lead with the reading, then the timeline; exact order read back from Apple, every image COMPLETE",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-shot-order-pre-submit.txt"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:23+00:00"
+      }
+    },
+    {
+      "sequence": 503,
+      "at": "2026-12-19T10:43:24+00:00",
+      "gate": "apple.build",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "Build 38, version 1.0.7, archived locally from clean merge commit 7c6526d0816a52d9ed86f6f08b4355c808a14faa (PR #314), Xcode 27A9275, iphoneos27.1, .ipa SHA-256 5564139be85efb7b490cb9da0da39cd9fddcfcc79ac9cb92fd67e9d486542d91",
+        "evidence": [
+          "/Volumes/ssd/builds/xcode/newsworthy/release/38/summary.json"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:24+00:00"
+      }
+    },
+    {
+      "sequence": 504,
+      "at": "2026-12-19T10:43:24+00:00",
+      "gate": "apple.upload",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "Build 38 validated, uploaded and processed VALID",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-validate.txt; newsworthy-app-review-daily-20261219T093520Z-upload.txt"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:24+00:00"
+      }
+    },
+    {
+      "sequence": 505,
+      "at": "2026-12-19T10:43:24+00:00",
+      "gate": "apple.testflight",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "Build 38 in Release QA (internal IN_BETA_TESTING, 1 tester), What to Test set; no external group",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-testers.txt; newsworthy-app-review-daily-20261219T093520Z-betagroup.txt"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:24+00:00"
+      }
+    },
+    {
+      "sequence": 506,
+      "at": "2026-12-19T10:43:25+00:00",
+      "gate": "apple.privacy-label",
+      "result": {
+        "state": "done",
+        "owner": "agent",
+        "basis": "observed",
+        "summary": "Manifests, store data and the published label agree (5 data types); no change needed",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-privacy.txt"
+        ],
+        "next_action": "",
+        "updated_at": "2026-12-19T10:43:25+00:00"
+      }
+    },
+    {
+      "sequence": 507,
+      "at": "2026-12-19T10:43:25+00:00",
+      "gate": "apple.review",
+      "result": {
+        "state": "waiting_provider",
+        "owner": "provider",
+        "basis": "observed",
+        "summary": "1.0.6 (37) is live (READY_FOR_DISTRIBUTION). 1.0.7 build 38 submitted: submission b76adffa-5a47-43e9-bbf9-4355d95b1a84 and version 70791ff6-9493-4c9e-b01f-d8ae568fcd48 read WAITING_FOR_REVIEW, AFTER_APPROVAL",
+        "evidence": [
+          "newsworthy-app-review-daily-20261219T093520Z-submit.txt; newsworthy-app-review-daily-20261219T093520Z-readback.json"
+        ],
+        "next_action": "Read Apple's review outcome for 1.0.7 (asc.mjs status)",
+        "updated_at": "2026-12-19T10:43:25+00:00"
       }
     }
   ],

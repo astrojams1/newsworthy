@@ -1,6 +1,6 @@
 # Newsworthy release ledger
 
-Updated: 2026-12-06T17:29:31+00:00
+Updated: 2026-12-19T10:43:25+00:00
 
 Repository: https://github.com/astrojams1/newsworthy
 
@@ -22,12 +22,12 @@ Generated from `ledger.json` by the app-release skill's `ledger.mjs`; never edit
 | apple.dsa | done | user | observed | 2026-09-16 | Digital Services Act compliance Active; Apple says current regulatory requirements completed. | — |
 | apple.privacy | done | agent | observed | 2026-11-26 | App Privacy published with Usage Data > Product Interaction (Analytics, not linked, not tracking) | None |
 | apple.review-contact | done | agent | observed | 2026-09-16 | Updated Apple review notes for the Privacy and Support footer and explicit no-login behavior; existing contact fields preserved. | — |
-| apple.listing | done | agent | observed | 2026-12-06 | 1.0.6 listing: en-US subtitle 'How big is the news right now?' (#305); What's New in en-US and 24 languages names Pipsqueak in More apps; Review Notes lead with 1.0.6 changes (3,995 chars). Screenshots and preview kept: no captured screen or preview scene shows the More apps list. Not metadata-only: the More apps list changed in the bundle. | — |
-| apple.build | done | agent | observed | 2026-11-24 | Build 35, version 1.0.5, archived locally from clean merge commit ae5de53b6c59f8d8f86bf83a933f0295e362e196 (PR #295), Xcode 27A9275, iphoneos27.1, .ipa SHA-256 3e38846a4761c6a389e8abfc829cc15070cd5e365d17b1e658cdbe111f59970b; validated, uploaded, processed VALID. | — |
+| apple.listing | done | agent | observed | 2026-12-19 | 1.0.7 listing: score-first gallery (#313); What's New in en-US and 24 languages names Moment to Meaning in More apps; Review Notes 3,982 characters; all saved and read back | — |
+| apple.build | done | agent | observed | 2026-12-19 | Build 38, version 1.0.7, archived locally from clean merge commit 7c6526d0816a52d9ed86f6f08b4355c808a14faa (PR #314), Xcode 27A9275, iphoneos27.1, .ipa SHA-256 5564139be85efb7b490cb9da0da39cd9fddcfcc79ac9cb92fd67e9d486542d91 | — |
 | apple.native | done | agent | observed | 2026-09-16 | Replacement native UI checked on iPhone 16 Pro Max and iPad Pro 13-inch iOS 18.3: light/dark, no About, footer links, iPad share popover, iPhone small/medium widgets and small tap-to-open. | — |
-| apple.upload | done | agent | observed | 2026-12-06 | 1.0.6 build 37: local Xcode 27A9275 archive of clean merge commit 4d11e87e577a4e5d78d2777a0e8055bc69493442, ipa sha256 300e90de86ae54cce07c6303bdb8b09107da85c33099d0f2f882e8b4425a798c; validated, uploaded, VALID; in Release QA, internal IN_BETA_TESTING, What to Test set. | — |
+| apple.upload | done | agent | observed | 2026-12-19 | Build 38 validated, uploaded and processed VALID | — |
 | apple.availability | done | agent | observed | 2026-09-16 | Created availability for all 175 Apple territories; all enabled, no preorder, new territories enabled. Automatic release after approval retained. | — |
-| apple.review | waiting_provider | provider | observed | 2026-12-06 | 1.0.5 (36) is live (READY_FOR_DISTRIBUTION). 1.0.6 build 37 submitted: submission 2d53e871-e00e-4821-bda1-426bd8746990 WAITING_FOR_REVIEW, version WAITING_FOR_REVIEW, releaseType AFTER_APPROVAL, build 37 attached. | Read Apple's review outcome for 1.0.6 (asc.mjs status) |
+| apple.review | waiting_provider | provider | observed | 2026-12-19 | 1.0.6 (37) is live (READY_FOR_DISTRIBUTION). 1.0.7 build 38 submitted: submission b76adffa-5a47-43e9-bbf9-4355d95b1a84 and version 70791ff6-9493-4c9e-b01f-d8ae568fcd48 read WAITING_FOR_REVIEW, AFTER_APPROVAL | Read Apple's review outcome for 1.0.7 (asc.mjs status) |
 | apple.release | done | provider | observed | 2026-10-21 | 2026-10-21: Newsworthy 1.0.0 (build 27) is on sale in all 175 territories after the owner completed the Paid Apps Agreement banking; public US App Store page live. | — |
 | google.identity | done | user | observed | 2026-09-16 | Registration fee paid and Play Console reports identity successfully verified. | — |
 | google.device | done | user | observed | 2026-10-15 | 2026-10-15: after the owner verified the new phone in the Play Console mobile app, the 'Verify that you have access to an Android mobile device' task no longer appears on the AstroJams home page (checked in the built-in browser). | — |
@@ -43,13 +43,13 @@ Generated from `ledger.json` by the app-release skill's `ledger.mjs`; never edit
 | google.release | todo | agent | observed | 2026-09-16 | No public Android store release. | Release only after review/access approval and verify the public paid listing. |
 | apple.content-rights | done | agent | observed | 2026-09-16 | Saved DOES_NOT_USE_THIRD_PARTY_CONTENT: app presents its generated rating/sentence and original vector artwork, not third-party article/media feeds. | — |
 | google.artwork | done | agent | observed | 2026-10-16 | 2026-10-15: September APK9 gallery (mint palette, pre-timeline reading) retired. Five 1080x1920 screenshots (timeline, widget 2x2 light/dark + 4x3, reading light, reading dark, Settings), a 1024x500 feature graphic and the 512 px Stone icon rendered by store/scripts/render-google-play.mjs from 11 hash-checked captures of Play internal versionCode 15 (254686f, universal APK sha256 25c6cb8e...) on an API 35 Pixel 7 emulator. Emulator only; live readings of 15 October; no AI mention in any frame or caption. | — |
-| apple.gallery-order | done | agent | observed | 2026-10-01 | Both Apple screenshot families lead with the actual finite-week timeline. Exact final order, count, COMPLETE states and checksums read back. | — |
+| apple.gallery-order | done | agent | observed | 2026-12-19 | 1.0.7: both families lead with the reading, then the timeline; exact order read back from Apple, every image COMPLETE | — |
 | apple.widget-gallery-revision | done | agent | observed | 2026-09-16 | Replaced clashing wallpaper and unrelated icons with actual small/medium widget viewports on a plain neutral artboard; remote gallery read back COMPLETE. | — |
 | google.widget-fix | done | agent | observed | 2026-09-16 | APK9 compact 2x2 verified after owner resized and approved; existing expanded theme and APK8 periodic-refresh evidence retained | — |
 | apple.review-access | done | agent | observed | 2026-09-17 | Mac UI access recovered; Android native checks can proceed, and signed-in Chrome review message was already read. | — |
 | apple.review-notes | done | agent | observed | 2026-10-01 | Six-part Notes describe build26 purpose/setup/services/regions/rights and reference existing physical build21 recording with scope limitations. Existing private phone preserved; no secret/private contact values stored in repo. | — |
 | apple.physical-recording | done | agent | observed | 2026-09-17 | Supplied physical build7 recording inspected, prepared and sent with the six-part App Review reply. Posted message and video Download control verified. | — |
-| apple.testflight | done | agent | observed | 2026-11-24 | Build 35 in Release QA (internal IN_BETA_TESTING, 1 tester), What to Test set. The app has no external TestFlight group (asc.mjs status lists every group: only Release QA). | — |
+| apple.testflight | done | agent | observed | 2026-12-19 | Build 38 in Release QA (internal IN_BETA_TESTING, 1 tester), What to Test set; no external group | — |
 | google.large-text-build | done | agent | observed | 2026-09-17 | Corrective APK10 passed maximum-font and appearance-resume checks; original font scale restored. PR94 merged and productionAAB11 built and verified from its source. | — |
 | google.offline | done | agent | observed | 2026-09-17 | Installed APK9 passed offline foreground reopen and online recovery at maximum fontScale2.0. Original timestamp retained; retry and saved labels appear offline and clear on recovery. | — |
 | apple.header-background | done | agent | observed | 2026-09-17 | Owner physical build7 recording confirms plain title and Share icon in light appearance, resolving the reported unwanted glass backgrounds. | — |
@@ -100,7 +100,7 @@ Generated from `ledger.json` by the app-release skill's `ledger.mjs`; never edit
 | google.play-api | done | agent | observed | 2026-10-16 | First API upload: versionCode 15 via release --version-code 15 --track internal on 2026-10-15. Play Console reads back the internal track Active, release 1.0.0 available to internal testers, released 10:45 AM; next-version-code now returns 16. The run's log ended before the script's 'committed' line (session ended), so the commit was confirmed from Play instead. | — |
 | google.pricing | done | agent | observed | 2026-10-16 | 2026-10-16: owner created the Google payments profile (Create a merchant account ticked). Price set from USD 1.00 for all 177 countries / regions; Play's charm pricing gives USD 0.99 in the US, EUR 1.09 in Germany, GBP 0.89, JPY 170, INR 110; read back after reload with no region unpriced. Apple's US price is USD 1.00. | Owner may ask for an exact USD 1.00 US price; otherwise none. |
 | google.news-policy | done | agent | observed | 2026-10-21 | 2026-10-21: Play Policy status reads 'No issues found'; closed testing Alpha Active with release 1.0.0 (version 17) in 173 countries / regions. | — |
-| apple.privacy-label | done | agent | observed | 2026-11-26 | privacy-label.mjs check passes; submit --confirm accepted | None |
+| apple.privacy-label | done | agent | observed | 2026-12-19 | Manifests, store data and the published label agree (5 data types); no change needed | — |
 | apple.build-1.0.5 | done | agent | observed | 2026-11-26 | Build 36 (1.0.5) archived from 59702fb7, validated, uploaded, VALID, in Release QA | None |
 
 ## Run issues
@@ -115,7 +115,8 @@ Generated from `ledger.json` by the app-release skill's `ledger.mjs`; never edit
 | issue.localized-whatsnew-1.0.4 | done | agent | observed | 2026-11-19 | The 24 listing languages' What's New drafts (2026-11-18) said the app had not changed, false for 1.0.4. #287 rewrote each to name the rating prompt and the new language page; listing saved and read back all 24 | — |
 | issue.privacy-copy-channel | done | agent | observed | 2026-11-24 | The privacy page said the first-open message tells whether the app came from the App Store; the Expo app sends only debug or unknown. Fixed in #295 and served in production (healthz ae5de53). | — |
 | issue.simctl-screenshot-path | done | agent | observed | 2026-11-24 | simctl io screenshot into the QA folder or scratchpad failed (Operation not permitted) under the session sandbox; writing into the device's data/tmp and moving the file worked, and the XCUITest tour's shots came from its xcresult. | — |
-| issue.standard.more-apps | done | agent | observed | 2026-12-06 | 1.0.6: standards audit found the bundled More apps list missing Pipsqueak (Ouro, live). #306 regenerated moreAppsCatalog.ts from app-sites 8ae266b (11 apps); audit passes at 4d11e87 and build 37's main.jsbundle carries Pipsqueak (App Store id 6829277120). | — |
+| issue.standard.more-apps | done | agent | observed | 2026-12-19 | 1.0.7: standards audit found the bundled More apps list missing Moment to Meaning (Ouro, live). #314 regenerated moreAppsCatalog.ts from app-sites 610cfaf (12 apps); audit passes at 7c6526d and build 38's main.jsbundle carries Moment to Meaning (App Store id 6823809894). | — |
+| issue.workspace-npm-ci | done | agent | observed | 2026-12-19 | First local npm test and test:design failed (41 failures, packages not found): a second npm ci inside the apps/client workspace had pruned the root packages. A root npm ci alone restored them; 516 tests pass, 1 skipped, and 114 design tests pass. Run npm ci only from the repository root. | — |
 
 ## Product verification gates
 
@@ -4860,3 +4861,77 @@ Next: Read Apple's review outcome for 1.0.5
 - /Volumes/ssd/projects/app-release-daily/evidence/app-review-daily-20261206T170518Z-newsworthy-1.0.6-readback.json
 
 Next: Read Apple's review outcome for 1.0.6 (asc.mjs status)
+
+### 499. issue.standard.more-apps — done
+
+2026-12-19T10:43:22+00:00 · observed · agent
+
+1.0.7: standards audit found the bundled More apps list missing Moment to Meaning (Ouro, live). #314 regenerated moreAppsCatalog.ts from app-sites 610cfaf (12 apps); audit passes at 7c6526d and build 38's main.jsbundle carries Moment to Meaning (App Store id 6823809894).
+
+- newsworthy-app-review-daily-20261219T093520Z-audit.log; IPA 38 main.jsbundle
+
+### 500. issue.workspace-npm-ci — done
+
+2026-12-19T10:43:22+00:00 · observed · agent
+
+First local npm test and test:design failed (41 failures, packages not found): a second npm ci inside the apps/client workspace had pruned the root packages. A root npm ci alone restored them; 516 tests pass, 1 skipped, and 114 design tests pass. Run npm ci only from the repository root.
+
+- newsworthy-app-review-daily-20261219T093520Z-test.log; newsworthy-app-review-daily-20261219T093520Z-design.log
+
+### 501. apple.listing — done
+
+2026-12-19T10:43:23+00:00 · observed · agent
+
+1.0.7 listing: score-first gallery (#313); What's New in en-US and 24 languages names Moment to Meaning in More apps; Review Notes 3,982 characters; all saved and read back
+
+- newsworthy-app-review-daily-20261219T093520Z-listing.txt; newsworthy-app-review-daily-20261219T093520Z-review-details.txt
+
+### 502. apple.gallery-order — done
+
+2026-12-19T10:43:23+00:00 · observed · agent
+
+1.0.7: both families lead with the reading, then the timeline; exact order read back from Apple, every image COMPLETE
+
+- newsworthy-app-review-daily-20261219T093520Z-shot-order-pre-submit.txt
+
+### 503. apple.build — done
+
+2026-12-19T10:43:24+00:00 · observed · agent
+
+Build 38, version 1.0.7, archived locally from clean merge commit 7c6526d0816a52d9ed86f6f08b4355c808a14faa (PR #314), Xcode 27A9275, iphoneos27.1, .ipa SHA-256 5564139be85efb7b490cb9da0da39cd9fddcfcc79ac9cb92fd67e9d486542d91
+
+- /Volumes/ssd/builds/xcode/newsworthy/release/38/summary.json
+
+### 504. apple.upload — done
+
+2026-12-19T10:43:24+00:00 · observed · agent
+
+Build 38 validated, uploaded and processed VALID
+
+- newsworthy-app-review-daily-20261219T093520Z-validate.txt; newsworthy-app-review-daily-20261219T093520Z-upload.txt
+
+### 505. apple.testflight — done
+
+2026-12-19T10:43:24+00:00 · observed · agent
+
+Build 38 in Release QA (internal IN_BETA_TESTING, 1 tester), What to Test set; no external group
+
+- newsworthy-app-review-daily-20261219T093520Z-testers.txt; newsworthy-app-review-daily-20261219T093520Z-betagroup.txt
+
+### 506. apple.privacy-label — done
+
+2026-12-19T10:43:25+00:00 · observed · agent
+
+Manifests, store data and the published label agree (5 data types); no change needed
+
+- newsworthy-app-review-daily-20261219T093520Z-privacy.txt
+
+### 507. apple.review — waiting_provider
+
+2026-12-19T10:43:25+00:00 · observed · provider
+
+1.0.6 (37) is live (READY_FOR_DISTRIBUTION). 1.0.7 build 38 submitted: submission b76adffa-5a47-43e9-bbf9-4355d95b1a84 and version 70791ff6-9493-4c9e-b01f-d8ae568fcd48 read WAITING_FOR_REVIEW, AFTER_APPROVAL
+
+- newsworthy-app-review-daily-20261219T093520Z-submit.txt; newsworthy-app-review-daily-20261219T093520Z-readback.json
+
+Next: Read Apple's review outcome for 1.0.7 (asc.mjs status)

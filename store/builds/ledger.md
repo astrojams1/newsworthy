@@ -663,3 +663,29 @@ the generated list, and 2026-11-24's XCUITest tour covered the row. No cloud bui
 | (review notes length) | Adding 1.0.6's paragraph took the notes to 4,240 characters, over Apple's 4,000 | Tightened the 1.0.4/1.0.5 paragraphs and two setup lines in #306 | `review-details` saved and verified 3,995 characters |
 
 Not run: `npm run check:android-widget` (needs the cloud toolchain this Mac lacks; Android only).
+
+
+## 2026-12-19: version 1.0.7, build 38 to App Review (daily review run app-review-daily-20261219T093520Z)
+
+1.0.6 (build 37, from `4d11e87`) is live. The sweep offered Newsworthy as a `listing` candidate: #313 put the score
+first in both App Store galleries, which Apple takes only with a new version. It ships app-marketing's screenshots
+`listingTests` entry prepared 2026-12-17. `standards.mjs audit` then refused on the More apps list, which lacked Moment
+to Meaning (Ouro, live), so the version is not metadata-only. #314 regenerated the list from astrojams1/app-sites
+`610cfaf` (twelve apps), raised the version to 1.0.7, named the list change in What's New in en-US and all 24 languages,
+and led the Review Notes with it (3,982 of 4,000 characters). `npm test` (516 pass, 1 skipped), `npm run test:design`
+(114), `npm run check:app` and CI passed; production served the merge commit (`/healthz` `7c6526d`). Local Xcode archive
+from clean merge commit `7c6526d0816a52d9ed86f6f08b4355c808a14faa`, Xcode 27A9275, iphoneos27.1, `.ipa` SHA-256
+`5564139be85efb7b490cb9da0da39cd9fddcfcc79ac9cb92fd67e9d486542d91`; its `main.jsbundle` carries Moment to Meaning and its App
+Store id. Validated, uploaded, processed VALID; in Release QA, internal `IN_BETA_TESTING`, one tester, What to Test set.
+`asc.mjs listing` created 1.0.7 and read back all 24 languages; screenshots COMPLETE and their order read back from Apple,
+reading first; the preview stays (no scene shows More apps; every on-screen line is still in its source); App Privacy
+`check` passed; no events. `submit --confirm`: submission `b76adffa-5a47-43e9-bbf9-4355d95b1a84`; version and submission
+read `WAITING_FOR_REVIEW`, build 38, `AFTER_APPROVAL`. The row was not toured on a simulator again: only entries in the
+generated list changed. No cloud build, sandbox or spend.
+
+| Issue | Symptom and cause | Fix | Verified |
+| --- | --- | --- | --- |
+| `issue.standard.more-apps` | `standards.mjs audit` refused: the list lacked Moment to Meaning | #314 regenerated the list | Audit passes at `7c6526d`; build 38's bundle carries it |
+| `issue.workspace-npm-ci` | 41 local test failures, packages not found: `npm ci` run again inside `apps/client` pruned the root packages | One `npm ci` at the repository root | Full suites pass |
+
+Not run: `npm run check:android-widget` (needs the cloud toolchain this Mac lacks; Android only).
